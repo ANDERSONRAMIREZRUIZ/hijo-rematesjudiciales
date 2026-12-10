@@ -1,0 +1,635 @@
+﻿bytes: 22675
+=== COMIENZO ===
+/**
+ * Funci├│n para generar el HTML de los resultados
+ */
+function generar_listado_resultados($args) {
+    $query = new WP_Query($args);
+    $html = '';
+
+    if ($query->have_posts()) {
+        $html .= '<div class="resultados">';
+        while ($query->have_posts()) {
+            $query->the_post();
+            $contenido = wp_strip_all_tags(get_the_content());
+            
+            // Verificar si la funci├│n mb_strimwidth existe (requiere la extensi├│n mbstring)
+            if (function_exists('mb_strimwidth')) {
+                $descripcion = mb_strimwidth($contenido, 0, 130, '...');
+            } else {
+                // Fallback para servidores sin la extensi├│n mbstring
+                $descripcion = (strlen($contenido) > 130) ? substr($contenido, 0, 130) . '...' : $contenido;
+            }
+
+            $html .= '<div class="item">';
+            $html .= '<p class="item-title"><a href="' . esc_url(get_permalink()) . '">' . esc_html(get_the_title()) . '</a></p>';
+            $html .= '<p class="item-excerpt">' . esc_html($descripcion) . '</p>';
+            $html .= '<a href="' . esc_url(get_permalink()) . '" class="ver-postura">M├ís Informaci├│n</a>';
+            $html .= '</div>';
+        }
+        $html .= '</div>';
+
+        if ($query->max_num_pages > 1) {
+            $html .= '<div class="paginacion">';
+            $html .= paginate_links(array(
+                'total' => $query->max_num_pages,
+                'current' => max(1, $args['paged']),
+                'type' => 'plain'
+            ));
+            $html .= '</div>';
+        }
+    } else {
+        $html .= '<div class="no-results"><p>No se encontraron resultados.</p></div>';
+    }
+    wp_reset_postdata();
+    return $html;
+}
+
+/**
+ * Handler para la petici├│n AJAX
+ */
+add_action('wp_ajax_filtrar_judicial', 'ajax_filtrar_judicial');
+add_action('wp_ajax_nopriv_filtrar_judicial', 'ajax_filtrar_judicial');
+function ajax_filtrar_judicial() {
+    $cat_slug = isset($_POST['categoria']) ? sanitize_text_field($_POST['categoria']) : '';
+    $subcat_slug = isset($_POST['subcategoria']) ? sanitize_text_field($_POST['subcategoria']) : '';
+    $paged = isset($_POST['paged']) ? intval($_POST['paged']) : 1;
+
+    $args = array(
+        'post_type'      => 'post',
+        'posts_per_page' => 30,
+        'paged'          => $paged,
+    );
+
+    if (!empty($subcat_slug)) {
+        $args['tax_query'] = array(
+            array('taxonomy' => 'category', 'field' => 'slug', 'terms' => $subcat_slug)
+        );
+    } elseif (!empty($cat_slug)) {
+        $args['tax_query'] = array(
+            array(
+                'taxonomy' => 'category',
+                'field' => 'slug',
+                'terms' => $cat_slug,
+                'include_children' => true
+            )
+        );
+    }
+
+    echo generar_listado_resultados($args);
+    wp_die();
+}
+
+function buscador_avanzado_shortcode($atts) {
+
+    // Atributos del shortcode
+    $atts = shortcode_atts(array(
+        'categoria' => '',
+    ), $atts);
+
+    // Obtener valores de la URL
+    // Si el atributo 'categoria' del shortcode tiene valor, ese manda. Si no, buscamos en el GET.
+    $is_fixed       = !empty($atts['categoria']);
+    $cat_actual     = $is_fixed ? sanitize_text_field($atts['categoria']) : (isset($_GET['categoria']) ? sanitize_text_field($_GET['categoria']) : '');
+    $subcat_actual  = isset($_GET['subcategoria']) ? sanitize_text_field($_GET['subcategoria']) : '';
+
+    // --- DEBUG: Mostrar los par├ímetros GET recibidos ---
+    error_log('Buscador Judicial: Par├ímetros GET recibidos: ' . print_r($_GET, true));
+    error_log('Buscador Judicial: cat_actual: ' . $cat_actual);
+    error_log('Buscador Judicial: subcat_actual: ' . $subcat_actual);
+    error_log('Buscador Judicial: Modo fijo: ' . ($is_fixed ? 'S├¡' : 'No'));
+
+    // Inicializar
+    $cat_id    = 0;
+    $subcat_id = 0;
+
+    // Obtener categor├¡a principal
+    if (!empty($cat_actual)) {
+        $parent_term = get_category_by_slug($cat_actual);
+
+        if ($parent_term && !is_wp_error($parent_term)) {
+            $cat_id    = $parent_term->term_id;
+        }
+    }
+
+    // Obtener ID de la subcategor├¡a seleccionada
+    if (!empty($subcat_actual)) {
+        $sub_term = get_category_by_slug($subcat_actual);
+
+        if ($sub_term && !is_wp_error($sub_term)) {
+            $subcat_id = $sub_term->term_id;
+        }
+    }
+
+    // Obtener categor├¡as principales
+    $top_categories = get_categories(array(
+        'taxonomy'   => 'category',
+        'hide_empty' => false,
+        'parent'     => 0,
+    ));
+
+    ob_start();
+    ?>
+    <style>
+        .buscador-judicial {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            align-items: flex-end;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .filter-group {
+            flex: 1;
+            min-width: 200px;
+        }
+        .filter-group label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 10px;
+            color: #222;
+        }
+        .filter-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .reset-link {
+            font-size: 11px;
+            text-decoration: none;
+            color: #0073aa;
+            font-weight: 700;
+            background: #eef7fd;
+            padding: 4px 10px;
+            border-radius: 20px;
+        }
+        .filter-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #d1d1d1;
+            border-radius: 6px;
+            background-color: #fff;
+            font-size: 14px;
+            color: #111;
+            appearance: none;
+            -webkit-appearance: none;
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230073aa' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+            background-repeat: no-repeat;
+            background-position: right 15px center;
+            background-size: 15px;
+            box-shadow: inset 0 1px 2px rgba(0,0,0,0.05);
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .filter-group select:focus {
+            border-color: #0073aa;
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(0,115,170,0.1);
+        }
+        /* Estilos para el Modal M├│vil */
+        .mobile-subcat-trigger {
+            display: none;
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #d1d1d1;
+            border-radius: 6px;
+            background-color: #fff;
+            cursor: pointer;
+            text-align: left;
+            position: relative;
+            font-size: 14px;
+            color: #111;
+        }
+        .mobile-subcat-trigger::after {
+            content: 'Ôû╝';
+            position: absolute;
+            right: 15px;
+            font-size: 10px;
+            color: #0073aa;
+        }
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.6);
+            backdrop-filter: blur(2px);
+        }
+        .modal-content {
+            background-color: #fff;
+            margin: 15% auto;
+            width: 90%;
+            max-width: 350px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+        }
+        .modal-header-container {
+            padding: 15px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #eee;
+        }
+        .modal-header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: bold;
+        }
+        .modal-options {
+            max-height: 50vh;
+            overflow-y: auto;
+        }
+        #modal-search-input {
+            width: 100%;
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 14px;
+            outline: none;
+        }
+        .modal-option {
+            padding: 12px 15px;
+            border-bottom: 1px solid #f0f0f0;
+            cursor: pointer;
+            font-size: 13px; /* Tama├▒o de texto reducido */
+            color: #1a1919;
+        }
+        .modal-option:last-child { border-bottom: none; }
+        .modal-option:hover { background-color: #f0f7ff; }
+        .close-modal {
+            font-size: 24px;
+            cursor: pointer;
+            line-height: 1;
+            color: #777777;
+        }
+        .resultados {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+        .item {
+            background: #fff;
+            border: 1px solid #eee;
+            padding: 20px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-color: #0073aa;
+        }
+        .item-title {
+            margin: 0 0 10px 0;
+            line-height: 1.3;
+            font-weight: bold;
+            color: #0e0d0d !important;
+        }
+        .item-title a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .item-title a:hover {
+            color: #0073aa;
+        }
+        .ver-postura {
+            text-decoration: underline;
+            text-underline-offset: 5px;
+            color: #0073aa; /* Color de enlace por defecto de WordPress */
+            background-color: transparent; /* Sin fondo de bot├│n */
+            padding: 0; /* Sin padding de bot├│n */
+            border-radius: 0; /* Sin bordes redondeados */
+            font-weight: bold;
+            margin-top: 15px;
+            display: inline-block;
+            align-self: center;
+            transition: color 0.3s ease; /* Transici├│n para el color del texto */
+        }
+        .ver-postura:hover {
+            color: #005177; /* Color m├ís oscuro al pasar el rat├│n */
+            text-decoration: underline;
+        }
+        .ver-postura::after {
+            content: ''; /* Inicialmente vac├¡o */
+            display: inline-block;
+            margin-left: 5px; /* Espacio entre el texto y la flecha */
+            transform: translateX(-5px); /* La flecha empieza un poco a la izquierda */
+            opacity: 0; /* La flecha est├í oculta al principio */
+            transition: transform 0.3s ease, opacity 0.3s ease; /* Transici├│n para el movimiento y la aparici├│n */
+        }
+        .ver-postura:hover::after {
+            content: 'ÔåÆ'; /* Car├ícter de flecha hacia adelante */
+            transform: translateX(0); /* La flecha se mueve a su posici├│n final */
+            opacity: 1; /* La flecha se hace visible */
+        }
+        .item p {
+            color: #444;
+            line-height: 1.5;
+            margin: 0;
+        }
+        .paginacion {
+            margin-top: 40px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .paginacion a,
+        .paginacion span.current {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 38px;
+            height: 38px;
+            padding: 0 12px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.2s ease;
+        }
+        .paginacion a {
+            background: linear-gradient(135deg, #fca519 0%, #fa8128 100%);
+            color: #fff;
+            border: none;
+            box-shadow: 0 2px 5px rgba(252, 165, 25, 0.2);
+        }
+        .paginacion a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(252, 165, 25, 0.4);
+            color: #fff;
+        }
+        .paginacion span.current {
+            background-color: #333;
+            color: #fff;
+            border: none;
+        }
+        .resultados-container {
+            position: relative;
+            min-height: 200px;
+        }
+        .resultados-container.loading {
+            opacity: 0.5;
+            pointer-events: none;
+        }
+
+        @media (max-width: 768px) {
+            #subcat_select {
+                display: none;
+            }
+            .mobile-subcat-trigger {
+                display: block;
+            }
+            /* Estilos para vista de lista compacta en m├│vil */
+            .resultados {
+                gap: 10px; /* Espaciado m├ís corto entre items */
+            }
+            .item {
+                padding: 15px;
+                position: relative;
+            }
+            .item-title { 
+                margin-bottom: 0; /* Eliminar espacio inferior al no haber descripci├│n */
+            }
+            .item-excerpt, 
+            .ver-postura {
+                display: none !important; /* Ocultar descripci├│n y bot├│n */
+            }
+        }
+    </style>
+
+    <form method="POST" id="form-buscador-judicial" class="buscador-judicial">
+        <?php if (!$is_fixed) : ?>
+            <div class="filter-group">
+                <label for="cat_select">Filtrar por categor├¡a</label>
+                <select name="categoria" id="cat_select">
+                    <option value="">Todas las categor├¡as</option>
+                    <?php foreach ($top_categories as $cat): ?>
+                        <option value="<?php echo esc_attr($cat->slug); ?>" <?php selected($cat_actual, $cat->slug); ?>>
+                            <?php echo esc_html($cat->name); ?>
+                        </option>
+                    <?php endforeach; ?>
+                </select>
+            </div>
+        <?php else: ?>
+            <input type="hidden" name="categoria" value="<?php echo esc_attr($cat_actual); ?>">
+        <?php endif; ?>
+
+        <?php 
+        // Mostrar subcategor├¡as solo si hay una categor├¡a principal seleccionada
+        if ($cat_id > 0) : 
+            $subcategorias = get_categories(array(
+                'parent'     => $cat_id,
+                'hide_empty' => false,
+            ));
+
+            if (!empty($subcategorias)) : ?>
+                <div class="filter-group">
+                    <div class="filter-header">
+                        <label for="subcat_select" style="margin-bottom: 0;">Ubicaci├│n / Departamento</label>
+                        <a href="#" id="reset-subcat" class="reset-link">VER TODOS</a>
+                    </div>
+                    <?php 
+                    $current_sub_name = 'Todos los departamentos';
+                    foreach ($subcategorias as $sub) {
+                        if ($subcat_actual === $sub->slug) {
+                            $current_sub_name = $sub->name;
+                            break;
+                        }
+                    }
+                    ?>
+                    <div class="mobile-subcat-trigger" id="subcat_trigger">
+                        <?php echo esc_html($current_sub_name); ?>
+                    </div>
+                    <select name="subcategoria" id="subcat_select">
+                        <option value="">Todos los departamentos</option>
+                        <?php foreach ($subcategorias as $sub): ?>
+                            <option value="<?php echo esc_attr($sub->slug); ?>" <?php selected($subcat_actual, $sub->slug); ?>>
+                                <?php echo esc_html($sub->name); ?>
+                            </option>
+                        <?php endforeach; ?>
+                    </select>
+                </div>
+
+                <!-- Ventana emergente para m├│viles -->
+                <div id="subcat_modal" class="modal-overlay">
+                    <div class="modal-content">
+                        <div class="modal-header-container">
+                            <div class="modal-header-top">
+                                <span>Seleccionar Ubicaci├│n</span>
+                                <span class="close-modal">&times;</span>
+                            </div>
+                            <div class="modal-search-box">
+                                <input type="text" id="modal-search-input" placeholder="Buscar departamento...">
+                            </div>
+                        </div>
+                        <div class="modal-options">
+                            <div class="modal-option" data-value="">Todos los departamentos</div>
+                            <?php foreach ($subcategorias as $sub): ?>
+                                <div class="modal-option" data-value="<?php echo esc_attr($sub->slug); ?>">
+                                    <?php echo esc_html($sub->name); ?>
+                                </div>
+                            <?php endforeach; ?>
+                        </div>
+                    </div>
+                </div>
+            <?php endif; ?>
+        <?php endif; ?>
+    </form>
+
+    <div id="judicial-response-container" class="resultados-container">
+    <?php
+    $paged = max(1, get_query_var('paged'), get_query_var('page'));
+
+    $args = array(
+        'post_type'      => 'post',
+        'posts_per_page' => 30,
+        'paged'          => $paged,
+    );
+
+    // Filtro por categor├¡a
+    if (!empty($subcat_id)) {
+        // Si hay subcategor├¡a, filtramos espec├¡ficamente por ella
+        $args['tax_query'] = array(
+            array(
+                'taxonomy' => 'category',
+                'field'    => 'term_id',
+                'terms'    => array($subcat_id),
+            ),
+        );
+    } elseif (!empty($cat_id)) {
+        // Si solo hay categor├¡a principal, incluimos a los hijos
+        $args['tax_query'] = array(
+            array(
+                'taxonomy'         => 'category',
+                'field'            => 'term_id',
+                'terms'            => array($cat_id),
+                'include_children' => true,
+            ),
+        );
+    }
+
+    echo generar_listado_resultados($args);
+    ?>
+    </div>
+
+    <script>
+    jQuery(document).ready(function($) {
+        const $form = $('#form-buscador-judicial');
+        const $container = $('#judicial-response-container');
+
+        function enviarFiltro(page = 1) {
+            const data = {
+                action: 'filtrar_judicial',
+                categoria: $('[name="categoria"]').val(),
+                subcategoria: $('[name="subcategoria"]').val(),
+                paged: page
+            };
+
+            $container.addClass('loading');
+
+            $.ajax({
+                url: '<?php echo admin_url('admin-ajax.php'); ?>',
+                type: 'POST',
+                data: data,
+                success: function(response) {
+                    $container.removeClass('loading').html(response);
+                    
+                    // Scroll suave hacia el inicio de los resultados para ver el cambio
+                    $('html, body').animate({
+                        scrollTop: $container.offset().top - 100
+                    }, 500);
+                },
+                error: function() {
+                    $container.removeClass('loading');
+                    console.error("Error al cargar los resultados.");
+                }
+            });
+        }
+
+        // Detectar cambios en los selectores
+        $(document).on('change', '#cat_select, #subcat_select', function(e) {
+            e.preventDefault();
+            // Si se cambia la categor├¡a principal, reseteamos la subcategor├¡a
+            if($(this).attr('id') === 'cat_select') {
+                $('[name="subcategoria"]').val('');
+            }
+            enviarFiltro(1);
+        });
+
+        // Acceso directo para "Ver todos" los departamentos
+        $(document).on('click', '#reset-subcat', function(e) {
+            e.preventDefault();
+            $('#subcat_select').val('').trigger('change');
+            $('#subcat_trigger').text('Todos los departamentos');
+            // El trigger('change') ya dispara enviarFiltro(1)
+        });
+
+        // Buscador interno en el modal
+        $(document).on('keyup', '#modal-search-input', function() {
+            const value = $(this).val().toLowerCase();
+            $('.modal-option').each(function() {
+                const text = $(this).text().toLowerCase();
+                // Si es la opci├│n "Todos", siempre la mostramos
+                $(this).toggle(text.indexOf(value) > -1 || $(this).data('value') === '');
+            });
+        });
+
+        // Detectar clics en la paginaci├│n
+        $(document).on('click', '.paginacion a', function(e) {
+            e.preventDefault();
+            const href = $(this).attr('href');
+            
+            // Buscador de p├ígina m├ís robusto que soporta todos los formatos de WordPress
+            const pageMatch = href.match(/(?:page\/|paged=|#)(\d+)/);
+            const page = pageMatch ? pageMatch[1] : 1;
+            
+            enviarFiltro(page);
+        });
+
+        // L├│gica del modal para m├│viles
+        $(document).on('click', '#subcat_trigger', function() {
+            $('#subcat_modal').fadeIn(200);
+            $('#modal-search-input').focus();
+        });
+
+        $(document).on('click', '.close-modal, .modal-overlay', function(e) {
+            if (e.target === this || $(this).hasClass('close-modal')) {
+                $('#subcat_modal').fadeOut(200);
+                $('#modal-search-input').val(''); // Limpiar b├║squeda al cerrar
+            }
+        });
+
+        $(document).on('click', '.modal-option', function() {
+            const val = $(this).data('value');
+            const text = $(this).text();
+            const $subSelect = $('#subcat_select');
+            
+            $subSelect.val(val).trigger('change');
+            $('#subcat_trigger').text(text);
+            $('#subcat_modal').fadeOut(200);
+        });
+    });
+    </script>
+    <?php
+
+    return ob_get_clean();
+}
+
+add_shortcode('buscador_avanzado', 'buscador_avanzado_shortcode');=== FIN ===

@@ -1,0 +1,1844 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remates judiciales en Colombia · Casas, apartamentos, lotes y fincas</title>
+<meta name="description" content="Remates judiciales activos en Colombia con precio base, avalúo y fecha de cierre. Filtra por tipo de inmueble, departamento y presupuesto.">
+<meta name="theme-color" content="#123A61">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Prata&display=swap" rel="stylesheet">
+<style>
+/* ============ Tokens ============ */
+:root{
+  color-scheme:light;
+  --navy:#1C4E7F;
+  --navy-900:#123A61;
+  --navy-800:#17456F;
+  --navy-050:#EEF4FA;
+  --navy-100:#DCE8F4;
+  --orange:#FCA519;
+  --orange-600:#E08B00;
+  --orange-050:#FFF6E6;
+  --cream:#FBF6EC;
+  --cream-line:#E9DFC9;
+  --ink:#16222E;
+  --ink-2:#37485A;
+  --muted:#52657A;
+  --muted-2:#7C8B9C;
+  --line:#E2E9F0;
+  --line-strong:#CBD8E4;
+  --bg:#F6F8FA;
+  --white:#fff;
+  --green:#0B6B46;
+  --green-050:#E8F6EF;
+  --red:#B42318;
+  --red-050:#FDECEA;
+  --radius:14px;
+  --shadow:0 1px 2px rgba(0,0,0,.05), 0 10px 26px rgba(0,0,0,.06);
+  --shadow-lg:0 18px 44px rgba(0,0,0,.13);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --font:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --display:'Prata',Georgia,serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
+  font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;
+  -webkit-tap-highlight-color:transparent;
+}
+img,svg{display:block}
+a{color:var(--navy);text-decoration:none;text-underline-offset:3px}
+button{font:inherit;color:inherit}
+h1,h2,h3,p{margin:0}
+ul,ol,dl,dd{margin:0}
+.container{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-999px;top:8px;z-index:200;background:var(--navy);color:#fff;padding:10px 16px;border-radius:8px}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:4px}
+[hidden]{display:none!important}
+::selection{background:var(--orange);color:#2A1B00}
+body{caret-color:var(--navy)}
+*{scrollbar-width:thin;scrollbar-color:var(--navy-100) transparent}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-thumb{background:var(--navy-100);border:3px solid var(--bg);border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:#C4D6E8}
+
+/* ============ Top bar ============ */
+.topbar{background:var(--navy-900);color:#D6E3F1;font-size:12.5px;letter-spacing:.01em}
+.topbar .container{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:38px;padding-top:8px;padding-bottom:8px}
+.topbar strong{color:#fff;font-weight:600}
+.topbar-links{display:flex;align-items:center;gap:18px}
+.topbar-links a{color:#D6E3F1}
+.topbar-links a:hover{color:#fff}
+.dot{width:6px;height:6px;border-radius:50%;background:#57D9A3;display:inline-block;margin-right:7px;vertical-align:1px}
+
+/* ============ Header ============ */
+.site-header{background:#fff;border-bottom:1px solid var(--line);position:relative;z-index:30}
+.site-header .container{display:flex;align-items:center;gap:32px;min-height:74px}
+.brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+.brand-mark{width:42px;height:42px;border-radius:11px;background:var(--navy);display:grid;place-items:center;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.brand-mark svg{width:24px;height:24px;color:var(--orange)}
+.brand-text{line-height:1.05}
+.brand-name{font-weight:700;color:var(--navy-900);font-size:16.5px;letter-spacing:-.01em}
+.brand-sub{display:block;font-size:11px;font-weight:600;letter-spacing:.13em;color:var(--muted);margin-top:3px}
+.main-nav{display:flex;align-items:center;gap:24px;margin-left:8px}
+.main-nav a{font-size:13.5px;font-weight:500;color:var(--ink-2);padding:6px 0;background:linear-gradient(var(--navy),var(--navy)) left bottom/0 1.5px no-repeat;transition:background-size .25s var(--ease)}
+.main-nav a:hover{color:var(--navy);background-size:100% 1.5px}
+.header-actions{margin-left:auto;display:flex;align-items:center;gap:12px}
+.link-login{font-size:13.5px;font-weight:600;color:var(--ink-2);padding:8px 6px}
+.link-login:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;border-radius:9px;font-weight:600;font-size:14px;padding:12px 18px;transition:background .18s,transform .18s,box-shadow .18s,color .18s;text-align:center}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--orange);color:#2A1B00;box-shadow:0 2px 0 rgba(0,0,0,.12)}
+.btn-primary:hover{background:#FFB43A;transform:translateY(-1px)}
+.btn-primary:focus-visible{outline-color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-800)}
+.btn-ghost{background:#fff;color:var(--navy);border:1px solid var(--line-strong)}
+.btn-ghost:hover{border-color:var(--navy);background:var(--navy-050)}
+.btn[disabled]{opacity:.55;cursor:not-allowed;transform:none;box-shadow:none}
+.btn-block{width:100%}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(155deg,#123A61 0%,#1C4E7F 58%,#23598C 100%);
+  padding:64px 0 104px;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(640px 340px at 90% -6%, rgba(252,165,25,.22), transparent 64%),
+    radial-gradient(560px 400px at 2% 112%, rgba(255,255,255,.10), transparent 70%);
+}
+.hero-inner{position:relative;max-width:820px;text-align:center}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(32px,4.4vw,48px);line-height:1.13;letter-spacing:-.015em;max-width:18ch;margin-left:auto;margin-right:auto;text-wrap:balance}
+.hero h1 em{font-style:normal;color:#FFC65C}
+.hero-sub{margin:18px auto 0;max-width:64ch;color:#D9E6F4;font-size:15.5px}
+.hero-proof{margin-top:28px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;font-size:13px;color:#CBDCEC}
+.hero-proof span{display:inline-flex;align-items:center;gap:7px}
+.hero-proof svg{width:16px;height:16px;color:var(--orange);flex-shrink:0}
+
+/* ============ Search panel ============ */
+.search-wrap{position:relative;margin-top:-52px;z-index:10}
+.search-panel{background:#fff;border-radius:16px;box-shadow:0 20px 44px -18px rgba(0,0,0,.45);border:1px solid var(--line);padding:20px}
+.search-panel form{display:grid;grid-template-columns:1.1fr 1.1fr 1fr auto;gap:14px;align-items:end}
+.field label{display:block;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+.select-wrap{position:relative}
+.select-wrap::after{content:"";position:absolute;right:14px;top:50%;width:8px;height:8px;border-right:2px solid var(--navy);border-bottom:2px solid var(--navy);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+select,input[type=text],input[type=email]{
+  width:100%;height:48px;border:1px solid var(--line-strong);border-radius:9px;background:#fff;
+  padding:0 38px 0 13px;font:inherit;font-size:14px;color:var(--ink);appearance:none;
+  transition:border-color .18s,box-shadow .18s;
+}
+select:focus,input:focus{border-color:var(--navy);box-shadow:0 0 0 3px rgba(28,78,127,.14);outline:none}
+input::placeholder{color:var(--muted);opacity:1}
+.search-panel .btn{height:48px;padding:0 22px;white-space:nowrap}
+
+/* ============ Listing ============ */
+.listing{padding:40px 0 16px}
+.breadcrumb{font-size:12.5px;color:var(--muted);margin-bottom:16px}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--navy);text-decoration:underline}
+.breadcrumb span{margin:0 7px;color:#B8C5D3}
+.listing-head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:22px}
+.listing-head h2{font-size:clamp(24px,3vw,32px);font-weight:700;color:var(--navy-900);letter-spacing:-.025em;line-height:1.18}
+.count-pill{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:26px;padding:0 10px;border-radius:99px;background:var(--navy-050);color:var(--navy);font-size:14px;font-weight:700;vertical-align:middle;margin-left:8px;font-variant-numeric:tabular-nums}
+.listing-head p{color:var(--muted);font-size:14px;margin-top:7px;max-width:66ch}
+.head-note{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;color:var(--muted);max-width:310px;line-height:1.5;padding-bottom:3px}
+.head-note svg{width:15px;height:15px;color:var(--navy);flex-shrink:0;margin-top:2px}
+.head-note b{color:var(--ink-2);font-weight:600}
+
+/* Filters */
+.filters{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow);margin-bottom:18px}
+.chips-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.chips,.quick{display:flex;flex-wrap:wrap;gap:8px}
+.chip-divider{width:1px;height:24px;background:var(--line-strong);flex-shrink:0}
+.chip{border:1px solid var(--line-strong);background:#fff;color:var(--ink-2);border-radius:99px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:background .15s,border-color .15s,color .15s;white-space:nowrap}
+.chip:hover{border-color:var(--navy);background:var(--navy-050)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chip:focus-visible{outline-color:var(--navy)}
+.chip .n{font-size:11px;opacity:.72;font-weight:500;font-variant-numeric:tabular-nums}
+.filter-row{display:grid;grid-template-columns:1fr 1fr 1fr 1.4fr auto;gap:12px;align-items:end}
+.filter-row .field label{font-size:11px}
+.filter-row select,.filter-row input{height:44px;font-size:13.5px}
+.search-field{position:relative}
+.search-field input{padding-left:38px;padding-right:12px}
+.search-field svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--muted);pointer-events:none}
+.btn-clear{height:44px;padding:0 14px;background:transparent;border:1px dashed var(--line-strong);color:var(--muted);border-radius:9px;font-size:12.5px;font-weight:600;cursor:pointer;white-space:nowrap;transition:color .15s,border-color .15s,background .15s}
+.btn-clear:hover{color:var(--navy);border-color:var(--navy);background:var(--navy-050)}
+.btn-clear:disabled{opacity:.45;cursor:not-allowed}
+
+/* Filtros a la izquierda en escritorio; arriba en móvil */
+.listing-body{display:block}
+.listing-main{min-width:0}
+@media (min-width:1101px){
+  .listing-body{display:grid;grid-template-columns:264px minmax(0,1fr);gap:26px;align-items:start}
+  .filters{position:sticky;top:18px;margin-bottom:0;padding:18px;max-height:calc(100vh - 36px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line-strong) transparent}
+  .filters::-webkit-scrollbar{width:6px}
+  .filters::-webkit-scrollbar-thumb{background:var(--line-strong);border-radius:99px}
+  .filters::-webkit-scrollbar-track{background:transparent}
+  .chips-bar{flex-direction:column;align-items:stretch;gap:6px;padding-bottom:16px;margin-bottom:16px}
+  .chips,.quick{flex-direction:column;flex-wrap:nowrap;gap:6px}
+  .chip{justify-content:space-between;padding:9px 13px;border-radius:8px;font-size:13px}
+  .chip-divider{width:100%;height:1px;margin:8px 0;background:var(--line)}
+  .filter-row{grid-template-columns:1fr;gap:13px}
+  .filter-row .field{min-width:0}
+  .filter-row .btn-clear{width:100%}
+}
+
+.results-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 2px 14px;font-size:13px;color:var(--muted)}
+.results-bar strong{color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.live-dot{display:inline-flex;align-items:center;gap:7px}
+.live-dot::before{content:"";width:7px;height:7px;border-radius:50%;background:#18A56A;box-shadow:0 0 0 3px rgba(24,165,106,.14);flex-shrink:0}
+
+/* Grid + cards */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s var(--ease),box-shadow .25s var(--ease),border-color .25s;position:relative;cursor:pointer}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:var(--line-strong)}
+.card:has(.card-link:focus-visible){outline:3px solid var(--orange);outline-offset:3px}
+.cover{position:relative;height:158px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(145deg,var(--navy-050),#D7E5F3);border-bottom:1px solid var(--line)}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(130% 95% at 50% -10%, rgba(255,255,255,.6), transparent 64%)}
+.cover::after{content:"";position:absolute;left:50%;top:50%;width:200px;height:200px;transform:translate(-50%,-50%);border:1px solid rgba(28,78,127,.10);border-radius:50%}
+.cover.casa{background:linear-gradient(145deg,#EAF2FA,#D3E3F2)}
+.cover.apartamento{background:linear-gradient(145deg,#EDF1F8,#D8E1EF)}
+.cover.lote{background:linear-gradient(145deg,#EDF5EC,#D5E7D2)}
+.cover.finca{background:linear-gradient(145deg,#F4F3E8,#E1E0C8)}
+.cover-icon{position:relative;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.72);border:1px solid rgba(28,78,127,.14);display:grid;place-items:center;color:var(--navy);box-shadow:0 6px 16px rgba(0,0,0,.09);transition:transform .3s var(--ease)}
+.card:hover .cover-icon{transform:scale(1.07)}
+.cover-icon svg{width:30px;height:30px}
+.badge-desc{position:absolute;right:12px;top:12px;background:var(--green);color:#fff;font-size:12px;font-weight:700;padding:5px 9px;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.20);font-variant-numeric:tabular-nums}
+.card-body{padding:16px 16px 15px;display:flex;flex-direction:column;flex:1}
+.card-flag{display:inline-block;align-self:flex-start;background:var(--orange-050);color:#6B4500;border:1px solid #FFDFA0;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 8px;border-radius:5px;margin-bottom:9px}
+.card-title{font-size:16px;font-weight:600;line-height:1.34;color:var(--ink);letter-spacing:-.01em}
+.card-link{color:inherit;text-decoration:none}
+.card-link::after{content:"";position:absolute;inset:0;z-index:1;border-radius:var(--radius)}
+.card:hover .card-link{text-decoration:underline;text-decoration-color:var(--navy-100);text-decoration-thickness:2px}
+.card-loc{font-size:12px;font-weight:500;color:var(--muted);margin-top:4px;letter-spacing:.01em}
+.card-price{margin-top:12px;font-size:23px;font-weight:700;color:var(--navy-900);letter-spacing:-.025em;line-height:1.1;font-variant-numeric:tabular-nums}
+.card-price-label{display:block;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.09em;text-transform:uppercase;margin-bottom:3px}
+.card-avaluo{font-size:12px;color:var(--muted);margin-top:3px}
+.card-avaluo s{color:#68737F}
+.card-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-2)}
+.card-meta span{display:inline-flex;align-items:center;gap:5px}
+.card-meta svg{width:14px;height:14px;color:var(--muted)}
+.card-meta time{font-variant-numeric:tabular-nums}
+.urg{font-weight:600;border-radius:5px;padding:2px 7px;font-size:11.5px;font-variant-numeric:tabular-nums}
+.urg.hot{background:var(--red-050);color:var(--red)}
+.urg.soon{background:var(--orange-050);color:#8A5A00}
+.urg.month{background:var(--navy-050);color:var(--navy)}
+.urg.past{background:#EDEFF2;color:#5E6A77}
+.card-foot{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:14px}
+.btn-card{flex:1;padding:9px 12px;font-size:13px;height:38px;pointer-events:none}
+.fav{width:38px;height:38px;border-radius:9px;border:1px solid var(--line-strong);background:#fff;display:grid;place-items:center;cursor:pointer;color:var(--muted);transition:color .15s,border-color .15s,background .15s;flex-shrink:0;position:relative;z-index:2}
+.fav:hover{border-color:#E9BDB7;color:var(--red);background:#FFF7F6}
+.fav[aria-pressed="true"]{color:var(--red);border-color:#E9BDB7;background:var(--red-050)}
+.fav svg{width:17px;height:17px}
+.fav[aria-pressed="true"] svg{fill:currentColor}
+.fav:focus-visible{outline-color:var(--navy)}
+
+/* Empty + load more */
+.empty{background:#fff;border:1px dashed var(--line-strong);border-radius:14px;padding:56px 24px;text-align:center;display:none}
+.empty.show{display:block}
+.empty-icon{width:58px;height:58px;border-radius:50%;background:var(--navy-050);display:grid;place-items:center;margin:0 auto 14px;color:var(--navy)}
+.empty h3{font-size:18px;color:var(--navy-900)}
+.empty p{color:var(--muted);font-size:14px;margin-top:6px}
+.empty .btn{margin-top:18px}
+.more-wrap{display:flex;flex-direction:column;align-items:center;gap:10px;padding:30px 0 8px}
+.more-wrap .btn{min-width:240px}
+.more-note{font-size:12px;color:var(--muted)}
+
+/* ============ How ============ */
+.how{padding:28px 0 64px}
+.how-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:start}
+.how h2{font-family:var(--display);font-weight:400;font-size:clamp(26px,3vw,34px);color:var(--navy-900);line-height:1.2;letter-spacing:-.01em;max-width:18ch;text-wrap:balance}
+.how-intro p{color:var(--muted);font-size:14.5px;margin-top:16px;max-width:46ch}
+.link-arrow{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;margin-top:20px}
+.link-arrow svg{width:15px;height:15px;transition:transform .2s var(--ease)}
+.link-arrow:hover svg{transform:translateX(3px)}
+.how-list{list-style:none;padding:0;counter-reset:none}
+.how-list li{display:grid;grid-template-columns:38px 1fr;gap:16px;padding:22px 0;border-top:1px solid var(--line)}
+.how-list li:first-child{border-top:0;padding-top:22px}
+.how-num{font-family:var(--display);font-size:22px;color:#8A5300;line-height:1.2}
+.how-list h3{font-size:15.5px;font-weight:600;color:var(--ink);letter-spacing:-.005em}
+.how-list p{font-size:13.5px;color:var(--muted);margin-top:5px;max-width:56ch}
+
+/* ============ Membership ============ */
+.member{background:var(--cream);border-top:1px solid var(--cream-line);border-bottom:1px solid var(--cream-line);padding:48px 0}
+.member-inner{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.member h2{font-family:var(--display);font-weight:400;font-size:clamp(25px,3vw,32px);color:var(--navy-900);line-height:1.2;letter-spacing:-.01em;max-width:18ch;text-wrap:balance}
+.member-intro p{color:#5D5A4E;font-size:14px;margin-top:14px;max-width:48ch}
+.member-side{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.member-list{list-style:none;padding:0;display:grid;grid-template-columns:1fr;gap:10px;width:100%}
+.member-list li{display:flex;align-items:flex-start;gap:8px;font-size:13px;color:var(--ink-2)}
+.member-list svg{width:15px;height:15px;color:var(--green);flex-shrink:0;margin-top:2px}
+.member-side .btn{min-width:200px}
+
+/* ============ Footer ============ */
+.site-footer{background:var(--navy-900);color:#C6D6E6;padding:50px 0 0;font-size:13.5px}
+.footer-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:32px;padding-bottom:40px}
+.site-footer .brand-name{color:#fff}
+.site-footer .brand-sub{color:#8FA9C2}
+.site-footer .brand-mark{background:#1C4E7F;box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}
+.site-footer p{color:#A9BED3;margin-top:14px;max-width:38ch;font-size:13px}
+.footer-col h3{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#93ADC6;margin-bottom:14px}
+.footer-col a{display:block;color:#D6E3F1;padding:4px 0;font-size:13px;width:fit-content}
+.footer-col a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.13);padding:18px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:12px;color:#8FA9C2}
+.footer-bottom a{color:#8FA9C2}
+.footer-bottom a:hover{color:#fff}
+.footer-legal{display:flex;gap:18px}
+
+/* ============ Responsive ============ */
+@media (min-width:1101px) and (max-height:819px){
+  .filters{position:static;max-height:none}
+}
+@media (max-width:1100px){
+  .main-nav{display:none}
+  .hero{padding-bottom:96px}
+  .search-panel form{grid-template-columns:1fr 1fr;gap:12px}
+  .search-panel .btn{grid-column:1/-1}
+  .how-grid{grid-template-columns:1fr;gap:32px}
+  .member-inner{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:1100px){
+  .filter-row{grid-template-columns:1fr 1fr 1fr}
+  .filter-row .search-field{grid-column:1/-1}
+  .filter-row .btn-clear{grid-column:1/-1;justify-self:start}
+}
+@media (max-width:720px){
+  .topbar-links{display:none}
+  .site-header .container{min-height:66px}
+  .brand-mark{width:38px;height:38px}
+  .brand-name{font-size:15px}
+  .header-actions .btn{padding:10px 13px;font-size:13px}
+  .link-login{display:none}
+  .hero{padding:42px 0 88px}
+  .hero h1{max-width:none}
+  .hero-sub{font-size:14.5px}
+  .hero-proof{gap:8px 16px;font-size:12.5px}
+  .search-wrap{margin-top:-44px}
+  .search-panel{padding:16px;border-radius:14px}
+  .search-panel form{grid-template-columns:1fr}
+  .listing{padding-top:30px}
+  .listing-head{flex-direction:column;align-items:flex-start;gap:12px}
+  .head-note{max-width:none}
+  .chips-bar{flex-wrap:nowrap;overflow-x:auto;padding-bottom:12px;margin-bottom:12px;scrollbar-width:none}
+  .chips-bar::-webkit-scrollbar{display:none}
+  .chips,.quick{flex-wrap:nowrap}
+  .chip{flex-shrink:0}
+  .filter-row{grid-template-columns:1fr 1fr}
+  .filter-row .field:nth-child(3){grid-column:1/-1}
+  .filter-row .search-field{grid-column:1/-1}
+  .filter-row .btn-clear{grid-column:1/-1;width:100%;justify-self:stretch}
+  .grid{grid-template-columns:1fr;gap:16px}
+  .cover{height:150px}
+  .results-bar{flex-direction:column;align-items:flex-start;gap:4px}
+  .member{padding:38px 0}
+  .member-list{grid-template-columns:1fr}
+  .member-side .btn{width:100%}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:26px}
+  .footer-bottom{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#listado">Saltar al listado de remates</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-gavel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 4l6 6"/><path d="M17 3l4 4"/><path d="M3 21h9"/><path d="M6.5 17.5L14 10l3 3-7.5 7.5z"/><path d="M2 12l4 4"/>
+  </symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/>
+  </symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+  </symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8z"/>
+  </symbol>
+  <symbol id="i-house" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/>
+  </symbol>
+  <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16"/><path d="M14 9h4a2 2 0 0 1 2 2v10"/><path d="M2 21h20"/><path d="M7 7h4M7 11h4M7 15h4M17 13h1M17 17h1"/>
+  </symbol>
+  <symbol id="i-land" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 19h18"/><path d="M4 19V9l8-5 8 5v10"/><path d="M8 19v-5h3v5M14 19v-5h2.5v5"/><path d="M2 22h20"/>
+  </symbol>
+  <symbol id="i-finca" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 21h18"/><path d="M5 21V11l7-6 7 6v10"/><path d="M5 15h14"/><path d="M10 21v-4h4v4"/><path d="M2 8c2 0 2-2 4-2s2 2 4 2"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 6L9 17l-5-5"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 12h14M13 6l6 6-6 6"/>
+  </symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+  </symbol>
+</svg>
+
+<div class="topbar">
+  <div class="container">
+    <span><span class="dot"></span><strong>Datos actualizados hoy</strong> · Fuente: avisos y edictos judiciales</span>
+    <div class="topbar-links">
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#membresia">Planes</a>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="#" aria-label="Remates Judiciales Colombia, inicio">
+      <span class="brand-mark"><svg><use href="#i-gavel"/></svg></span>
+      <span class="brand-text">
+        <span class="brand-name">Remates Judiciales</span>
+        <span class="brand-sub">COLOMBIA</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Principal">
+      <a href="#listado">Remates</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#membresia">Membresías</a>
+    </nav>
+    <div class="header-actions">
+      <a class="link-login" href="#membresia">Ingresar</a>
+      <a class="btn btn-primary" href="#listado">Ver remates</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>Antes de pujar, <em>entiende el inmueble</em>.</h1>
+        <p class="hero-sub">Remates judiciales de casas, apartamentos, lotes y fincas en Colombia. Precio base, avalúo y fecha de cierre a la vista; el expediente completo cuando lo necesites.</p>
+        <div class="hero-proof">
+          <span><svg aria-hidden="true"><use href="#i-check"/></svg> Precio y fecha sin registro</span>
+          <span><svg aria-hidden="true"><use href="#i-check"/></svg> Filtros por ubicación y presupuesto</span>
+          <span><svg aria-hidden="true"><use href="#i-check"/></svg> El edicto completo con membresía</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="search-wrap">
+    <div class="container">
+      <div class="search-panel">
+        <form id="hero-form" aria-label="Buscar remates">
+          <div class="field">
+            <label for="hero-tipo">Tipo de inmueble</label>
+            <div class="select-wrap">
+              <select id="hero-tipo" name="tipo">
+                <option value="">Todos los tipos</option>
+                <option value="Casa">Casa</option>
+                <option value="Apartamento">Apartamento</option>
+                <option value="Lote">Lote</option>
+                <option value="Finca">Finca</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="hero-depto">Departamento</label>
+            <div class="select-wrap">
+              <select id="hero-depto" name="depto">
+                <option value="">Todo el país</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="hero-precio">Presupuesto</label>
+            <div class="select-wrap">
+              <select id="hero-precio" name="precio">
+                <option value="">Cualquier precio</option>
+                <option value="0-100">Hasta $100 millones</option>
+                <option value="100-250">$100 a $250 millones</option>
+                <option value="250-500">$250 a $500 millones</option>
+                <option value="500-99999">Más de $500 millones</option>
+              </select>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit">
+            <svg width="18" height="18" aria-hidden="true"><use href="#i-search"/></svg>
+            Buscar remates
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <section class="listing" id="listado">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="#">Inicio</a><span>/</span><a href="#listado">Remates</a><span>/</span>Inmuebles
+      </nav>
+
+      <div class="listing-head">
+        <div>
+          <h2>Remates activos en Colombia <span class="count-pill" id="total-top">0</span></h2>
+          <p>Filtra por tipo, ubicación y presupuesto. Los precios y las fechas son públicos; el expediente se abre con la membresía.</p>
+        </div>
+        <div class="head-note">
+          <svg aria-hidden="true"><use href="#i-lock"/></svg>
+          <span><b>El edicto, el radicado y el juzgado</b> requieren membresía. El precio base, el avalúo y la fecha no.</span>
+        </div>
+      </div>
+
+      <div class="listing-body">
+      <form class="filters" id="filtros" aria-label="Filtros del listado">
+        <div class="chips-bar">
+          <div class="chips" role="group" aria-label="Tipo de inmueble" id="chips">
+            <button type="button" class="chip" data-tipo="" aria-pressed="true">Todos <span class="n" data-count="all"></span></button>
+            <button type="button" class="chip" data-tipo="Casa" aria-pressed="false">Casas <span class="n" data-count="Casa"></span></button>
+            <button type="button" class="chip" data-tipo="Apartamento" aria-pressed="false">Apartamentos <span class="n" data-count="Apartamento"></span></button>
+            <button type="button" class="chip" data-tipo="Lote" aria-pressed="false">Lotes <span class="n" data-count="Lote"></span></button>
+            <button type="button" class="chip" data-tipo="Finca" aria-pressed="false">Fincas <span class="n" data-count="Finca"></span></button>
+            <button type="button" class="chip" data-tipo="Carros" aria-pressed="false">Carros <span class="n" data-count="Carros"></span></button>
+            <button type="button" class="chip" data-tipo="Motos" aria-pressed="false">Motos <span class="n" data-count="Motos"></span></button>
+            <button type="button" class="chip" data-tipo="Comerciales" aria-pressed="false">Comerciales <span class="n" data-count="Comerciales"></span></button>
+            <button type="button" class="chip" data-tipo="Muebles" aria-pressed="false">Muebles <span class="n" data-count="Muebles"></span></button>
+          </div>
+          <span class="chip-divider" aria-hidden="true"></span>
+          <div class="quick" role="group" aria-label="Filtros rápidos">
+            <button type="button" class="chip" id="q-semana" aria-pressed="false">Cierran en 7 días <span class="n" id="n-semana"></span></button>
+            <button type="button" class="chip" id="q-descuento" aria-pressed="false">Con descuento <span class="n" id="n-descuento"></span></button>
+          </div>
+        </div>
+        <div class="filter-row">
+          <div class="field">
+            <label for="f-depto">Departamento</label>
+            <div class="select-wrap">
+              <select id="f-depto">
+                <option value="">Todos</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-precio">Precio base</label>
+            <div class="select-wrap">
+              <select id="f-precio">
+                <option value="">Cualquier precio</option>
+                <option value="0-100">Hasta $100 M</option>
+                <option value="100-250">$100 – $250 M</option>
+                <option value="250-500">$250 – $500 M</option>
+                <option value="500-99999">Más de $500 M</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-orden">Ordenar por</label>
+            <div class="select-wrap">
+              <select id="f-orden">
+                <option value="cierre">Cierran pronto</option>
+                <option value="precio-asc">Menor precio</option>
+                <option value="precio-desc">Mayor precio</option>
+                <option value="descuento">Mayor descuento</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-buscar">Ciudad o palabra clave</label>
+            <div class="search-field">
+              <svg aria-hidden="true"><use href="#i-search"/></svg>
+              <input type="text" id="f-buscar" placeholder="Ej. Soacha, Bogotá, lote…" autocomplete="off">
+            </div>
+          </div>
+          <button type="button" class="btn-clear" id="limpiar" disabled>Limpiar filtros</button>
+        </div>
+      </form>
+
+      <div class="listing-main">
+      <div class="results-bar">
+        <span id="resumen" aria-live="polite"><strong>0</strong> remates</span>
+        <span class="live-dot">Actualizado hoy, 9 de diciembre de 2026</span>
+      </div>
+
+      <div class="grid" id="grid"></div>
+
+      <div class="empty" id="empty">
+        <div class="empty-icon"><svg width="26" height="26" aria-hidden="true"><use href="#i-search"/></svg></div>
+        <h3>No hay remates con esos filtros</h3>
+        <p>Prueba con otro departamento, amplía el rango de precio o quita la búsqueda.</p>
+        <button type="button" class="btn btn-navy" id="reset-empty">Ver todos los remates</button>
+      </div>
+
+      <div class="more-wrap" id="more-wrap">
+        <button type="button" class="btn btn-ghost" id="mas">Ver más remates</button>
+        <span class="more-note" id="more-note"></span>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="como-funciona">
+    <div class="container how-grid">
+      <div class="how-intro">
+        <h2>Un remate no es una compra tradicional.</h2>
+        <p>El precio es el punto de partida. Antes de pujar conviene revisar de dónde sale el inmueble, qué se está rematando y cuánto margen deja el avalúo.</p>
+        <a class="link-arrow" href="#listado">Ver una ficha de ejemplo <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <ol class="how-list">
+        <li>
+          <span class="how-num" aria-hidden="true">1</span>
+          <div>
+            <h3>Precio base y avalúo</h3>
+            <p>La base de la licitación y el avalúo pericial muestran el descuento real. Un precio bajo sin referencia no es una oportunidad.</p>
+          </div>
+        </li>
+        <li>
+          <span class="how-num" aria-hidden="true">2</span>
+          <div>
+            <h3>Fecha y estado del proceso</h3>
+            <p>Un remate aplazado o vencido cambia la decisión. Separamos los activos de los que ya cerraron y marcamos cuando la fecha se mueve.</p>
+          </div>
+        </li>
+        <li>
+          <span class="how-num" aria-hidden="true">3</span>
+          <div>
+            <h3>Edicto, juzgado y radicado</h3>
+            <p>El expediente dice qué se remata, en qué condiciones y quién ordena la venta. Es la parte que no aparece en un anuncio común.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="member" id="membresia">
+    <div class="container member-inner">
+      <div class="member-intro">
+        <h2>La ficha completa, cuando la necesites.</h2>
+        <p>El precio y la fecha son públicos. El expediente que necesitas para preparar una postura seria está en la membresía.</p>
+      </div>
+      <div class="member-side">
+        <ul class="member-list">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Edicto, radicado y juzgado</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Análisis de la postura y del avalúo</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Sin anuncios</li>
+        </ul>
+        <a class="btn btn-navy" href="#">Ver planes</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#" aria-label="Remates Judiciales Colombia">
+          <span class="brand-mark"><svg><use href="#i-gavel"/></svg></span>
+          <span class="brand-text">
+            <span class="brand-name">Remates Judiciales</span>
+            <span class="brand-sub">COLOMBIA</span>
+          </span>
+        </a>
+        <p>Información pública de remates judiciales de inmuebles en Colombia, organizada para que puedas decidir con datos.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Remates</h3>
+        <a href="#listado">Casas</a>
+        <a href="#listado">Apartamentos</a>
+        <a href="#listado">Lotes</a>
+        <a href="#listado">Fincas</a>
+      </div>
+      <div class="footer-col">
+        <h3>Recursos</h3>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#membresia">Membresías</a>
+        <a href="#">Preguntas frecuentes</a>
+      </div>
+      <div class="footer-col">
+        <h3>Contacto</h3>
+        <a href="mailto:hola@rematesjudiciales.click">hola@rematesjudiciales.click</a>
+        <a href="#">Centro de ayuda</a>
+        <a href="#">Términos y privacidad</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Remates Judiciales Colombia. Todos los derechos reservados.</span>
+      <div class="footer-legal">
+        <a href="#">Términos</a>
+        <a href="#">Privacidad</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const REMATES = [
+    {
+        "id": 36081,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 306029850,
+        "avaluo": 437185500,
+        "descuento": 30,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "Casa-lote en Bogotá. Base Licitación: $306.029.850 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/casa-lote-en-bogota-base-licitacion-306-029-850-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35960,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 54204675,
+        "avaluo": 77435250,
+        "descuento": 30,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "25% de Bien inmueble en Bogota, Base Licitación $54.204.675 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/25-de-bien-inmueble-en-bogota-base-licitacion-54-204-675-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35927,
+        "tipo": "Apartamento",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 104753250,
+        "avaluo": 149647500,
+        "descuento": 30,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "Apartamento en Bogotá, Base Licitación: $104.753.250 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/bogota-apto\/apartamento-en-bogota-base-licitacion-104-753-250-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35903,
+        "tipo": "Apartamento",
+        "ciudad": "Soacha",
+        "depto": "Cundinamarca",
+        "precio": 91610400,
+        "avaluo": 130872000,
+        "descuento": 30,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "Apartamento en Soacha, Cundinamarca. Base Licitación $91.610.400 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/cundinamarca-apt\/apartamento-en-soacha-cundinamarca-base-licitacion-91-610-400-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35900,
+        "tipo": "Apartamento",
+        "ciudad": "Soacha",
+        "depto": "Cundinamarca",
+        "precio": 97545000,
+        "avaluo": 139350000,
+        "descuento": 30,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "Apartamento en Soacha, Cundinamarca. Base Licitación $97.545.000 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/cundinamarca-apt\/apartamento-en-soacha-cundinamarca-base-licitacion-97-545-000-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35873,
+        "tipo": "Apartamento",
+        "ciudad": "Soacha",
+        "depto": "Cundinamarca",
+        "precio": 69938400,
+        "avaluo": 99912000,
+        "descuento": 30,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "Apartamento en Soacha, Cundinamarca. Base Licitación: $69.938.400 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/cundinamarca-apt\/apartamento-en-soacha-cundinamarca-base-licitacion-69-938-400-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35798,
+        "tipo": "Finca",
+        "ciudad": "Castilla La Nueva",
+        "depto": "Meta",
+        "precio": 1175043744,
+        "avaluo": 1678633920,
+        "descuento": 30,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "Predio rural en Castilla La Nueva, Meta Base Licitación $1.175.043.744 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-fincas\/meta-fin\/predio-rural-en-castilla-la-nueva-meta-base-licitacion-1-175-043-744-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35768,
+        "tipo": "Apartamento",
+        "ciudad": "Duitama",
+        "depto": "Boyacá",
+        "precio": 289087815,
+        "avaluo": 412982593,
+        "descuento": 30,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "Bien inmueble en Duitama, Boyacá Base Licitación: $289.087.815,1 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/boyaca-apto\/bien-inmueble-en-duitama-boyaca-base-licitacion-289-087-8151-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35741,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 350136065,
+        "avaluo": 50019437900,
+        "descuento": 99,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "Casa en Bogotá D.C., Base Licitación: $350.136.065,30 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/casa-en-bogota-d-c-base-licitacion-350-136-06530-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35738,
+        "tipo": "Casa",
+        "ciudad": "Barranquilla",
+        "depto": "Atlántico",
+        "precio": 939309000,
+        "avaluo": 1341870000,
+        "descuento": 30,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "Bien inmueble en Barranquilla, Atlántico Base Licitación: $939.309.000 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/atlantico\/bien-inmueble-en-barranquilla-atlantico-base-licitacion-939-309-000-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35566,
+        "tipo": "Comerciales",
+        "ciudad": "Aguazul",
+        "depto": "Casanare",
+        "precio": 121828700,
+        "avaluo": 0,
+        "descuento": 0,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "Bodega en Aguazul, Casanare. Base Licitación $121.828.700 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/comerciales\/bodega-en-aguazul-casanare-base-licitacion-121-828-700-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 34949,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 266012250,
+        "avaluo": 380017500,
+        "descuento": 30,
+        "fecha": "2026-12-09",
+        "dias": 0,
+        "titulo": "Bien inmueble en Bogotá, Base Licitación $266.012.250 el 9 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/bien-inmueble-en-bogota-base-licitacion-266-012-250-el-9-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36024,
+        "tipo": "Lote",
+        "ciudad": "San juan del Cesar",
+        "depto": "La Guajira",
+        "precio": 20508000,
+        "avaluo": 0,
+        "descuento": 0,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Inmueble en San juan del Cesar, Guajira. base licitación $20.508.000, el 10 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/cesar-lot\/inmueble-en-san-juan-del-cesar-guajira-base-licitacion-20-508-000-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36005,
+        "tipo": "Finca",
+        "ciudad": "Anapoima",
+        "depto": "Cundinamarca",
+        "precio": 327545432,
+        "avaluo": 467922047,
+        "descuento": 30,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Finca en Anapoima, Cundinamarca. base licitación $327.545.432,9 el 10 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-fincas\/cundinamarca-fin\/finca-en-anapoima-cundinamarca-base-licitacion-327-545-4329-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35981,
+        "tipo": "Lote",
+        "ciudad": "Valle de San Juan",
+        "depto": "Tolima",
+        "precio": 70846865,
+        "avaluo": 0,
+        "descuento": 0,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Bien inmueble en Valle de San Juan, Tolima. Base Licitación $70.846.865 el 10 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/tolima-lot\/bien-inmueble-en-valle-de-san-juan-tolima-base-licitacion-70-846-865-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35978,
+        "tipo": "Carros",
+        "ciudad": "La Estrella",
+        "depto": "Antioquia",
+        "precio": 31694463,
+        "avaluo": 45277804,
+        "descuento": 30,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Kia Picanto Eko Taxi, junto con el cupo en La Estrella, Antioquia Base Licitación $31.694.463 el 10 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-carros\/antioquia-car\/kia-picanto-eko-taxi-junto-con-el-cupo-en-la-estrella-antioquia-base-licitacion-31-694-463-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35969,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 255195500,
+        "avaluo": 364565000,
+        "descuento": 30,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Inmueble en Bogotá, Base Licitación $255.195.500 el 10 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/inmueble-en-bogota-base-licitacion-255-195-500-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35957,
+        "tipo": "Casa",
+        "ciudad": "Dosquebradas",
+        "depto": "Risaralda",
+        "precio": 146993233,
+        "avaluo": 209990334,
+        "descuento": 30,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Inmuebles en Dosquebradas, Risaralda. Base Licitación $146.993.233,80 y $176.052.482,20 el 10 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/caldas\/inmuebles-en-dosquebradas-risaralda-base-licitacion-146-993-23380-y-176-052-48220-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35933,
+        "tipo": "Apartamento",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 329077350,
+        "avaluo": 470110500,
+        "descuento": 30,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Apartamento en Bogotá D.C., Base Licitación $329.077.350 el 10 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/bogota-apto\/apartamento-en-bogota-d-c-base-licitacion-329-077-350-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35924,
+        "tipo": "Apartamento",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 1140145650,
+        "avaluo": 1628779500,
+        "descuento": 30,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Inmueble en Bogotá D.C., Base Licitación $1.140.145.650 el 10 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/bogota-apto\/inmueble-en-bogota-d-c-base-licitacion-1-140-145-650-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35837,
+        "tipo": "Casa",
+        "ciudad": "Bolívar",
+        "depto": "Valle del Cauca",
+        "precio": 38989500,
+        "avaluo": 0,
+        "descuento": 0,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Casa en Bolívar, Valle del Cauca. Base Licitación $38.989.500 el 10 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/valle-del-cauca\/casa-en-bolivar-valle-del-cauca-base-licitacion-38-989-500-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35774,
+        "tipo": "Casa",
+        "ciudad": "Timbío",
+        "depto": "Cauca",
+        "precio": 117796000,
+        "avaluo": 16828000000,
+        "descuento": 99,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Casa lote en Timbío, Cauca. Base Licitación $117.796.000 el 10 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/cauca\/casa-lote-en-timbio-cauca-base-licitacion-117-796-000-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35716,
+        "tipo": "Lote",
+        "ciudad": "La Mesa Cundinamarca",
+        "depto": "Cundinamarca",
+        "precio": 93413250,
+        "avaluo": 133447500,
+        "descuento": 30,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Lote en La Mesa Cundinamarca. Base Licitación $93.413.250 el 10 de Diciembre de 2026.",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/cundinamarca-lot\/lote-en-la-mesa-cundinamarca-base-licitacion-93-413-250-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35584,
+        "tipo": "Finca",
+        "ciudad": "Ataco",
+        "depto": "Tolima",
+        "precio": 52513650,
+        "avaluo": 75019500,
+        "descuento": 30,
+        "fecha": "2026-12-10",
+        "dias": 1,
+        "titulo": "Predio rural en Ataco, Tolima. Base Licitación $52.513.650 el 10 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-fincas\/tolima-fin\/predio-rural-en-ataco-tolima-base-licitacion-52-513-650-el-10-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36111,
+        "tipo": "Lote",
+        "ciudad": "Yopal",
+        "depto": "Casanare",
+        "precio": 39907220,
+        "avaluo": 57010315,
+        "descuento": 30,
+        "fecha": "2026-12-11",
+        "dias": 2,
+        "titulo": "Bien inmueble en Yopal, Casanare. Base Licitación: $39.907.220 el 11 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/casanare-lot\/bien-inmueble-en-yopal-casanare-base-licitacion-39-907-220-el-11-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36060,
+        "tipo": "Casa",
+        "ciudad": "Puerto Tejada",
+        "depto": "Cauca",
+        "precio": 59213296,
+        "avaluo": 84590423,
+        "descuento": 30,
+        "fecha": "2026-12-11",
+        "dias": 2,
+        "titulo": "Bien inmueble en Puerto Tejada, Cauca. Base Licitación $59.213.296,40 el 11 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/cauca\/bien-inmueble-en-puerto-tejada-cauca-base-licitacion-59-213-29640-el-11-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36008,
+        "tipo": "Casa",
+        "ciudad": "Villavicencio",
+        "depto": "Meta",
+        "precio": 112000000,
+        "avaluo": 160000000,
+        "descuento": 30,
+        "fecha": "2026-12-11",
+        "dias": 2,
+        "titulo": "Casa en Villavicencio, Meta. Base Licitación $112.000.000 el 11 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/meta\/casa-en-villavicencio-meta-base-licitacion-112-000-000-el-11-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36002,
+        "tipo": "Casa",
+        "ciudad": "Cali",
+        "depto": "Valle del Cauca",
+        "precio": 380520000,
+        "avaluo": 543600000,
+        "descuento": 30,
+        "fecha": "2026-12-11",
+        "dias": 2,
+        "titulo": "Casa en Cali, Valle del Cauca. Base Licitación $380.520.000 el 11 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/valle-del-cauca\/casa-en-cali-valle-del-cauca-base-licitacion-380-520-000-el-11-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35990,
+        "tipo": "Casa",
+        "ciudad": "Valledupar",
+        "depto": "Cesar",
+        "precio": 146653500,
+        "avaluo": 209505000,
+        "descuento": 30,
+        "fecha": "2026-12-11",
+        "dias": 2,
+        "titulo": "Bien inmueble en Valledupar, Cesar. Base Licitación $146.653.500 el 11 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/cesar\/bien-inmueble-en-valledupar-cesar-base-licitacion-146-653-500-el-11-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35987,
+        "tipo": "Finca",
+        "ciudad": "San Antonio",
+        "depto": "Tolima",
+        "precio": 292108307,
+        "avaluo": 417297582,
+        "descuento": 30,
+        "fecha": "2026-12-11",
+        "dias": 2,
+        "titulo": "Inmueble en San Antonio, Tolima. Base Licitación $292.108.307 el 11 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-fincas\/tolima-fin\/inmueble-en-san-antonio-tolima-base-licitacion-292-108-307-el-11-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35984,
+        "tipo": "Lote",
+        "ciudad": "San Antonio",
+        "depto": "Tolima",
+        "precio": 49149835,
+        "avaluo": 70214050,
+        "descuento": 30,
+        "fecha": "2026-12-11",
+        "dias": 2,
+        "titulo": "Bien inmueble en San Antonio, Tolima Base Licitación $49.149.835 el 11 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/tolima-lot\/bien-inmueble-en-san-antonio-tolima-base-licitacion-49-149-835-el-11-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35975,
+        "tipo": "Apartamento",
+        "ciudad": "Villavicencio",
+        "depto": "Meta",
+        "precio": 113381100,
+        "avaluo": 161973000,
+        "descuento": 30,
+        "fecha": "2026-12-11",
+        "dias": 2,
+        "titulo": "Apartamento en Villavicencio, Meta. Base Licitación $113.381.100 el 11 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/meta-apto\/apartamento-en-villavicencio-meta-base-licitacion-113-381-100-el-11-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35921,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 390549336,
+        "avaluo": 390549336,
+        "descuento": 0,
+        "fecha": "2026-12-11",
+        "dias": 2,
+        "titulo": "Casa en Bogotá D.C., Base Licitación: $390.549.336 el 11 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/casa-en-bogota-d-c-base-licitacion-390-549-336-el-11-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35831,
+        "tipo": "Lote",
+        "ciudad": "Villagarzón",
+        "depto": "Putumayo",
+        "precio": 56507010,
+        "avaluo": 0,
+        "descuento": 0,
+        "fecha": "2026-12-11",
+        "dias": 2,
+        "titulo": "Predios rurales en Villagarzón, Putumayo Base Licitación $56.507.010 el 11 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/putumayo-lot\/predios-rurales-en-villagarzon-putumayo-base-licitacion-56-507-010-el-11-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36039,
+        "tipo": "Finca",
+        "ciudad": "Apulo",
+        "depto": "Cundinamarca",
+        "precio": 166740000,
+        "avaluo": 238200000,
+        "descuento": 30,
+        "fecha": "2026-12-14",
+        "dias": 5,
+        "titulo": "Bien inmueble en Apulo, Cundinamarca. Base Licitación $166.740.000 el 14 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-fincas\/cundinamarca-fin\/bien-inmueble-en-apulo-cundinamarca-base-licitacion-166-740-000-el-14-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36018,
+        "tipo": "Casa",
+        "ciudad": "Soacha",
+        "depto": "Cundinamarca",
+        "precio": 104510000,
+        "avaluo": 149300000,
+        "descuento": 30,
+        "fecha": "2026-12-14",
+        "dias": 5,
+        "titulo": "Casa en Soacha, Cundinamarca. Base Licitación $104.510.000 el 14 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/cundinamarca\/casa-en-soacha-cundinamarca-base-licitacion-104-510-000-el-14-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35804,
+        "tipo": "Casa",
+        "ciudad": "Yopal",
+        "depto": "Casanare",
+        "precio": 82544700,
+        "avaluo": 117921000,
+        "descuento": 30,
+        "fecha": "2026-12-14",
+        "dias": 5,
+        "titulo": "Bien inmueble urbano en Yopal, Casanare Base Licitación $82.544.700 el 14 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/casanare\/bien-inmueble-urbano-en-yopal-casanare-base-licitacion-82-544-700-el-14-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36126,
+        "tipo": "Casa",
+        "ciudad": "Santander de Quilichao",
+        "depto": "Cauca",
+        "precio": 132000000,
+        "avaluo": 0,
+        "descuento": 0,
+        "fecha": "2026-12-15",
+        "dias": 6,
+        "titulo": "Casa-lote en Santander de Quilichao, Cauca Base Licitación $132.000.000 el 15 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/santander\/casa-lote-en-santander-de-quilichao-cauca-base-licitacion-132-000-000-el-15-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36105,
+        "tipo": "Casa",
+        "ciudad": "Alvarado",
+        "depto": "Tolima",
+        "precio": 91952000,
+        "avaluo": 131360000,
+        "descuento": 30,
+        "fecha": "2026-12-15",
+        "dias": 6,
+        "titulo": "Bien inmueble en Alvarado, Tolima. Base Licitación $91.952.000 el 15 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/tolima\/bien-inmueble-en-alvarado-tolima-base-licitacion-91-952-000-el-15-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36099,
+        "tipo": "Lote",
+        "ciudad": "Apulo",
+        "depto": "Cundinamarca",
+        "precio": 78064350,
+        "avaluo": 111520500,
+        "descuento": 30,
+        "fecha": "2026-12-15",
+        "dias": 6,
+        "titulo": "Lote en Apulo, Cundinamarca. Base Licitación $78.064.350 el 15 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/cundinamarca-lot\/lote-en-apulo-cundinamarca-base-licitacion-78-064-350-el-15-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36096,
+        "tipo": "Lote",
+        "ciudad": "Apulo",
+        "depto": "Cundinamarca",
+        "precio": 88224150,
+        "avaluo": 126034500,
+        "descuento": 30,
+        "fecha": "2026-12-15",
+        "dias": 6,
+        "titulo": "Lote en Apulo, Cundinamarca. Base Licitación $88.224.150 el 15 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/cundinamarca-lot\/lote-en-apulo-cundinamarca-base-licitacion-88-224-150-el-15-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36066,
+        "tipo": "Lote",
+        "ciudad": "Arauca",
+        "depto": "Arauca",
+        "precio": 303800000,
+        "avaluo": 434000000,
+        "descuento": 30,
+        "fecha": "2026-12-15",
+        "dias": 6,
+        "titulo": "Lote y casa en Arauca, Arauca. Base Licitación $303.800.000 el 15 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/arauca-lot\/lote-y-casa-en-arauca-arauca-base-licitacion-303-800-000-el-15-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36063,
+        "tipo": "Apartamento",
+        "ciudad": "Medellín",
+        "depto": "Antioquia",
+        "precio": 40938000,
+        "avaluo": 40938000,
+        "descuento": 0,
+        "fecha": "2026-12-15",
+        "dias": 6,
+        "titulo": "Bien inmueble en Medellín, Antioquia. Base Licitación $40.938.000 el 15 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/antioquia-apto\/bien-inmueble-en-medellin-antioquia-base-licitacion-40-938-000-el-15-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36057,
+        "tipo": "Apartamento",
+        "ciudad": "Acacias",
+        "depto": "Meta",
+        "precio": 79679250,
+        "avaluo": 113827500,
+        "descuento": 30,
+        "fecha": "2026-12-15",
+        "dias": 6,
+        "titulo": "Apartamento en Acacias, Meta. Base Licitación: $79.679.250 el 15 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/meta-apto\/apartamento-en-acacias-meta-base-licitacion-79-679-250-el-15-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36048,
+        "tipo": "Casa",
+        "ciudad": "Villavicencio",
+        "depto": "Meta",
+        "precio": 114466450,
+        "avaluo": 163523500,
+        "descuento": 30,
+        "fecha": "2026-12-15",
+        "dias": 6,
+        "titulo": "Bien inmueble en Villavicencio, Meta. Base Licitación $114.466.450 el 15 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/meta\/bien-inmueble-en-villavicencio-meta-base-licitacion-114-466-450-el-15-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35725,
+        "tipo": "Apartamento",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 84522900,
+        "avaluo": 120747000,
+        "descuento": 30,
+        "fecha": "2026-12-15",
+        "dias": 6,
+        "titulo": "Apartamento en Bogotá D.C. Base Licitación $84.522.900 el 15 de Diciembre de 2026.",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/bogota-apto\/apartamento-en-bogota-d-c-base-licitacion-84-522-900-el-15-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 34979,
+        "tipo": "Casa",
+        "ciudad": "Fusagasugá",
+        "depto": "Cundinamarca",
+        "precio": 283802393,
+        "avaluo": 283802393,
+        "descuento": 0,
+        "fecha": "2026-12-15",
+        "dias": 6,
+        "titulo": "Inmueble urbano en Fusagasugá, Cundinamarca, Base Licitación $283.802.393 el 15 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/cundinamarca\/inmueble-urbano-en-fusagasuga-cundinamarca-base-licitacion-283-802-393-el-15-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36114,
+        "tipo": "Apartamento",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 92465100,
+        "avaluo": 132093000,
+        "descuento": 30,
+        "fecha": "2026-12-16",
+        "dias": 7,
+        "titulo": "Apartamento en Bogotá. Base Licitación $92.465.100 el 16 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/bogota-apto\/apartamento-en-bogota-base-licitacion-92-465-100-el-16-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36075,
+        "tipo": "Lote",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 520976823,
+        "avaluo": 520976823,
+        "descuento": 0,
+        "fecha": "2026-12-16",
+        "dias": 7,
+        "titulo": "Lote en Bogotá, Base Licitación $520.976.823 el 16 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/bogota-lot\/lote-en-bogota-base-licitacion-520-976-823-el-16-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36069,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 992451337,
+        "avaluo": 1417787625,
+        "descuento": 30,
+        "fecha": "2026-12-16",
+        "dias": 7,
+        "titulo": "Cuota parte (25%) de casa lote en Bogotá, Base Licitación $992.451.337,50 el 16 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/cuota-parte-25-de-casa-lote-en-bogota-base-licitacion-992-451-33750-el-16-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36045,
+        "tipo": "Carros",
+        "ciudad": "Acacías",
+        "depto": "Meta",
+        "precio": 40393500,
+        "avaluo": 57705000,
+        "descuento": 30,
+        "fecha": "2026-12-16",
+        "dias": 7,
+        "titulo": "Toyota Land Cruiser 2013 en Acacías, Meta Base Licitación $40.393.500 el 16 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-carros\/meta-car\/toyota-land-cruiser-2013-en-acacias-meta-base-licitacion-40-393-500-el-16-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36042,
+        "tipo": "Lote",
+        "ciudad": "Acacías",
+        "depto": "Meta",
+        "precio": 689500000,
+        "avaluo": 985000000,
+        "descuento": 30,
+        "fecha": "2026-12-16",
+        "dias": 7,
+        "titulo": "Lote de terreno urbano junto con casa en Acacías, Meta Base Licitación $689.500.000 el 16 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/meta-lot\/lote-de-terreno-urbano-junto-con-casa-en-acacias-meta-base-licitacion-689-500-000-el-16-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36033,
+        "tipo": "Apartamento",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 389844000,
+        "avaluo": 556920000,
+        "descuento": 30,
+        "fecha": "2026-12-16",
+        "dias": 7,
+        "titulo": "Bienes inmuebles en Bogotá, Base Licitación $389.844.000 el 16 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/bogota-apto\/bienes-inmuebles-en-bogota-base-licitacion-389-844-000-el-16-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36021,
+        "tipo": "Finca",
+        "ciudad": "Acacías",
+        "depto": "Meta",
+        "precio": 390768000,
+        "avaluo": 558240000,
+        "descuento": 30,
+        "fecha": "2026-12-16",
+        "dias": 7,
+        "titulo": "Inmuebles en Acacías, Meta y La Primavera, Vichada, Base Licitación $390.768.000 el 16 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-fincas\/meta-fin\/inmuebles-en-acacias-meta-y-la-primavera-vichada-base-licitacion-390-768-000-el-16-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35966,
+        "tipo": "Apartamento",
+        "ciudad": "Soacha",
+        "depto": "Cundinamarca",
+        "precio": 89818426,
+        "avaluo": 128312036,
+        "descuento": 30,
+        "fecha": "2026-12-16",
+        "dias": 7,
+        "titulo": "Apartamento en Soacha, Cundinamarca. Base Licitación $89.818.426 el 16 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/cundinamarca-apt\/apartamento-en-soacha-cundinamarca-base-licitacion-89-818-426-el-16-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 34456,
+        "tipo": "Finca",
+        "ciudad": "Pauna",
+        "depto": "Boyacá",
+        "precio": 78888084,
+        "avaluo": 106,
+        "descuento": 0,
+        "fecha": "2026-12-16",
+        "dias": 7,
+        "titulo": "Finca en Pauna, Boyacá. Base Licitación $78.888.084 el 16 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-fincas\/boyaca-fin\/finca-en-pauna-boyaca-base-licitacion-78-888-084-el-16-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36054,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 329000000,
+        "avaluo": 470000000,
+        "descuento": 30,
+        "fecha": "2026-12-18",
+        "dias": 9,
+        "titulo": "Bien inmueble en Bogotá. Base Licitación $329.000.000 el 18 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/bien-inmueble-en-bogota-base-licitacion-329-000-000-el-18-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 36011,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 1065304115,
+        "avaluo": 1065304115,
+        "descuento": 0,
+        "fecha": "2026-12-18",
+        "dias": 9,
+        "titulo": "Casa en Bogotá, Base Licitación $1.065.304.115 el 18 de diciembre de 2026",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/casa-en-bogota-base-licitacion-1-065-304-115-el-18-de-diciembre-de-2026\/"
+    },
+    {
+        "id": 35999,
+        "tipo": "Apartamento",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 135301950,
+        "avaluo": 193288500,
+        "descuento": 30,
+        "fecha": "2027-01-18",
+        "dias": 40,
+        "titulo": "Apartamento en Bogotá, Base Licitación $135.301.950 el 18 de enero de 2027",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/bogota-apto\/apartamento-en-bogota-base-licitacion-135-301-950-el-18-de-enero-de-2027\/"
+    },
+    {
+        "id": 36108,
+        "tipo": "Apartamento",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 26453700,
+        "avaluo": 37791000,
+        "descuento": 30,
+        "fecha": "2027-01-22",
+        "dias": 44,
+        "titulo": "Garaje en Bogotá. Base Licitación $26.453.700 el 22 de enero de 2027",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/bogota-apto\/garaje-en-bogota-base-licitacion-26-453-700-el-22-de-enero-de-2027\/"
+    },
+    {
+        "id": 35481,
+        "tipo": "Lote",
+        "ciudad": "Aguazul",
+        "depto": "Casanare",
+        "precio": 131795300,
+        "avaluo": 188279000,
+        "descuento": 30,
+        "fecha": "2027-01-22",
+        "dias": 44,
+        "titulo": "Lote en Aguazul, Casanare. Base Licitación $131.795.300 el 22 de enero de 2027",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/casanare-lot\/lote-en-aguazul-casanare-base-licitacion-131-795-300-el-22-de-enero-de-2027\/"
+    },
+    {
+        "id": 35082,
+        "tipo": "Lote",
+        "ciudad": "Chía",
+        "depto": "Cundinamarca",
+        "precio": 1751078000,
+        "avaluo": 2501540000,
+        "descuento": 30,
+        "fecha": "2027-01-25",
+        "dias": 47,
+        "titulo": "Lote en Chía, Cundinamarca, Base Licitación $1.751.078.000 en 25 de enero de 2027",
+        "link": "https:\/\/rematesjudiciales.click\/cat-lotes\/cundinamarca-lot\/lote-en-chia-cundinamarca-base-licitacion-1-751-078-000-en-25-de-enero-de-2027\/"
+    },
+    {
+        "id": 36120,
+        "tipo": "Apartamento",
+        "ciudad": "Girardot",
+        "depto": "Cundinamarca",
+        "precio": 115683960,
+        "avaluo": 165262800,
+        "descuento": 30,
+        "fecha": "2027-01-28",
+        "dias": 50,
+        "titulo": "Apartamento en Girardot, Cundinamarca. Base Licitación $115.683.960 el 28 de enero de 2027",
+        "link": "https:\/\/rematesjudiciales.click\/cat-apartamentos\/cundinamarca-apt\/apartamento-en-girardot-cundinamarca-base-licitacion-115-683-960-el-28-de-enero-de-2027\/"
+    },
+    {
+        "id": 34961,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 339924031,
+        "avaluo": 485605758,
+        "descuento": 30,
+        "fecha": "2027-01-28",
+        "dias": 50,
+        "titulo": "Inmueble en Bogotá D.C., Base Licitación $339.924.031 el 28 de enero de 2027",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/inmueble-en-bogota-d-c-base-licitacion-339-924-031-el-28-de-enero-de-2027\/"
+    },
+    {
+        "id": 36015,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 250000000,
+        "avaluo": 250000000,
+        "descuento": 0,
+        "fecha": "2027-02-11",
+        "dias": 64,
+        "titulo": "Inmueble de habitación en Bogotá, Base Licitación $250.000.000 el 11 de febrero de 2027",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/inmueble-de-habitacion-en-bogota-base-licitacion-250-000-000-el-11-de-febrero-de-2027\/"
+    },
+    {
+        "id": 36072,
+        "tipo": "Casa",
+        "ciudad": "Bogotá",
+        "depto": "Bogotá D.C.",
+        "precio": 302897000,
+        "avaluo": 432710000,
+        "descuento": 30,
+        "fecha": "2027-02-17",
+        "dias": 70,
+        "titulo": "Casa-lote en Bogotá Base Licitación: $302.897.000 el 17 de febrero de 2027",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/bogota\/casa-lote-en-bogota-base-licitacion-302-897-000-el-17-de-febrero-de-2027\/"
+    },
+    {
+        "id": 36087,
+        "tipo": "Casa",
+        "ciudad": "Sogamoso",
+        "depto": "Boyacá",
+        "precio": 705600000,
+        "avaluo": 705600000,
+        "descuento": 0,
+        "fecha": "2027-02-26",
+        "dias": 79,
+        "titulo": "Bien inmueble en Sogamoso, Boyacá. Base Licitación $705.600.000 el 26 de febrero de 2027",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/boyaca\/bien-inmueble-en-sogamoso-boyaca-base-licitacion-705-600-000-el-26-de-febrero-de-2027\/"
+    },
+    {
+        "id": 36117,
+        "tipo": "Casa",
+        "ciudad": "Soacha",
+        "depto": "Cundinamarca",
+        "precio": 93912000,
+        "avaluo": 134160000,
+        "descuento": 30,
+        "fecha": "2027-05-12",
+        "dias": 154,
+        "titulo": "Casa en Soacha. Base Licitación $93.912.000 el 12 de mayo de 2027",
+        "link": "https:\/\/rematesjudiciales.click\/cat-casas\/cundinamarca\/casa-en-soacha-base-licitacion-93-912-000-el-12-de-mayo-de-2027\/"
+    }
+];
+
+(function () {
+  'use strict';
+
+  const $  = (s, c) => (c || document).querySelector(s);
+  const $$ = (s, c) => Array.from((c || document).querySelectorAll(s));
+  const PAGE = 15;
+
+  const state = { tipo: '', depto: '', precio: '', orden: 'cierre', q: '', semana: false, descuento: false, visibles: PAGE };
+
+  const MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+  const norm = (s) => (s || '').toString().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const money = (n) => '$' + Math.round(n).toLocaleString('es-CO');
+  const shortDate = (ymd) => {
+    const [y, m, d] = ymd.split('-').map(Number);
+    return `${d} ${MESES[m - 1]} ${y}`;
+  };
+  // El tiempo restante se calcula al abrir la página, no se hereda del build.
+  const hoy = (() => { const d = new Date(); d.setHours(0, 0, 0, 0); return d; })();
+  const diasHasta = (ymd) => {
+    const [y, m, d] = ymd.split('-').map(Number);
+    return Math.round((new Date(y, m - 1, d) - hoy) / 86400000);
+  };
+  REMATES.forEach(r => { r.dias = diasHasta(r.fecha); });
+
+  const restante = (d) => {
+    if (d < 0) return { txt: 'Fecha cumplida', cls: 'past' };
+    if (d === 0) return { txt: 'Remate hoy', cls: 'hot' };
+    if (d === 1) return { txt: 'Cierra mañana', cls: 'hot' };
+    if (d <= 7) return { txt: `Cierra en ${d} días`, cls: 'hot' };
+    if (d <= 30) return { txt: `Cierra en ${d} días`, cls: 'soon' };
+    if (d < 365) {
+      const meses = Math.round(d / 30.44);
+      return { txt: meses <= 1 ? 'Falta 1 mes' : `Faltan ${meses} meses`, cls: 'month' };
+    }
+    const anios = Math.round(d / 365);
+    return { txt: anios <= 1 ? 'Falta 1 año' : `Faltan ${anios} años`, cls: 'month' };
+  };
+
+  const tipoClass = (t) => norm(t);
+  const tipoIcon = (t) => ({ 'Casa':'i-house', 'Apartamento':'i-building', 'Lote':'i-land', 'Finca':'i-finca' }[t] || 'i-house');
+  const esCuota = (r) => /cuota parte|%\s*(de|del)\s/i.test(r.titulo);
+
+  const deptos = Array.from(new Set(REMATES.map(r => r.depto)))
+    .sort((a, b) => a.localeCompare(b, 'es'))
+    .map(d => ({ nombre: d, n: REMATES.filter(r => r.depto === d).length }));
+
+  function llenarDeptos(select, conTodos) {
+    const frag = document.createDocumentFragment();
+    if (conTodos) {
+      const o = document.createElement('option');
+      o.value = ''; o.textContent = 'Todo el país';
+      frag.appendChild(o);
+    }
+    deptos.forEach(d => {
+      const o = document.createElement('option');
+      o.value = d.nombre;
+      o.textContent = `${d.nombre} (${d.n})`;
+      frag.appendChild(o);
+    });
+    select.appendChild(frag);
+  }
+  llenarDeptos($('#f-depto'), false);
+  llenarDeptos($('#hero-depto'), true);
+
+  // Conteos
+  $('#total-top').textContent = REMATES.length;
+  $$('#chips .chip').forEach(chip => {
+    const t = chip.dataset.tipo;
+    const n = t ? REMATES.filter(r => r.tipo === t).length : REMATES.length;
+    const span = $('[data-count="' + (t || 'all') + '"]', chip);
+    if (span) span.textContent = n;
+  });
+  $('#n-semana').textContent = REMATES.filter(r => r.dias >= 0 && r.dias <= 7).length;
+  $('#n-descuento').textContent = REMATES.filter(r => r.descuento >= 10).length;
+
+  const precioRango = (r) => {
+    if (!state.precio) return true;
+    const [min, max] = state.precio.split('-').map(Number);
+    return r.precio >= min * 1e6 && r.precio < max * 1e6;
+  };
+
+  function filtrar() {
+    const q = norm(state.q);
+    let out = REMATES.filter(r => {
+      if (state.tipo && r.tipo !== state.tipo) return false;
+      if (state.depto && r.depto !== state.depto) return false;
+      if (!precioRango(r)) return false;
+      if (state.semana && (r.dias < 0 || r.dias > 7)) return false;
+      if (state.descuento && r.descuento < 10) return false;
+      if (q) {
+        const blob = norm(r.tipo + ' ' + r.ciudad + ' ' + r.depto + ' ' + r.titulo);
+        if (!blob.includes(q)) return false;
+      }
+      return true;
+    });
+    if (state.orden === 'precio-asc') out.sort((a, b) => a.precio - b.precio);
+    else if (state.orden === 'precio-desc') out.sort((a, b) => b.precio - a.precio);
+    else if (state.orden === 'descuento') out.sort((a, b) => b.descuento - a.descuento || a.dias - b.dias);
+    else out.sort((a, b) => a.dias - b.dias || a.precio - b.precio);
+    return out;
+  }
+
+  function tarjeta(r) {
+    const urg = restante(r.dias);
+    const desc = r.descuento >= 10;
+    const art = document.createElement('article');
+    art.className = 'card';
+    art.innerHTML = `
+      <div class="cover ${tipoClass(r.tipo)}">
+        ${desc ? `<span class="badge-desc" aria-hidden="true">−${r.descuento}%</span>` : ''}
+        <span class="cover-icon"><svg aria-hidden="true"><use href="#${tipoIcon(r.tipo)}"/></svg></span>
+      </div>
+      <div class="card-body">
+        ${esCuota(r) ? '<div class="card-flag">Venta de cuota parte</div>' : ''}
+        <h3 class="card-title"><a class="card-link" href="${r.link}" target="_blank" rel="noopener" aria-label="${r.tipo} en ${r.ciudad}, ${r.depto}. Precio base ${money(r.precio)}. VER REMATE">${r.tipo} en ${r.ciudad}</a></h3>
+        <div class="card-loc">${r.depto} · Remate judicial</div>
+        <div class="card-price"><span class="card-price-label">Precio base</span>${money(r.precio)}</div>
+        ${r.avaluo > r.precio ? `<div class="card-avaluo">Avalúo <s>${money(r.avaluo)}</s></div>` : ''}
+        <div class="card-meta">
+          <span><svg aria-hidden="true"><use href="#i-calendar"/></svg><time datetime="${r.fecha}">${shortDate(r.fecha)}</time></span>
+          ${urg ? `<span class="urg ${urg.cls}">${urg.txt}</span>` : ''}
+        </div>
+        <div class="card-foot">
+          <span class="btn btn-ghost btn-card" aria-hidden="true">VER REMATE</span>
+          <button type="button" class="fav" aria-pressed="false" aria-label="Guardar ${r.tipo} en ${r.ciudad}" data-id="${r.id}">
+            <svg aria-hidden="true"><use href="#i-heart"/></svg>
+          </button>
+        </div>
+      </div>`;
+    art.dataset.id = r.id;
+    return art;
+  }
+
+  function render() {
+    const res = filtrar();
+    const grid = $('#grid');
+    grid.innerHTML = '';
+    const visibles = res.slice(0, state.visibles);
+    visibles.forEach(r => grid.appendChild(tarjeta(r)));
+
+    $('#empty').classList.toggle('show', res.length === 0);
+    $('#total-top').textContent = res.length;
+    $('#resumen').innerHTML = res.length
+      ? `<strong>${res.length}</strong> remate${res.length === 1 ? '' : 's'} · mostrando ${visibles.length}`
+      : 'Sin resultados';
+    $('#more-note').textContent = res.length > visibles.length
+      ? `Has visto ${visibles.length} de ${res.length}`
+      : (res.length ? 'Eso es todo por ahora' : '');
+    $('#mas').hidden = res.length <= visibles.length;
+    $('#limpiar').disabled = !filtrosActivos();
+
+    let favs = [];
+    try { favs = JSON.parse(localStorage.getItem('rj-favs') || '[]'); } catch (e) {}
+    $$('.fav', grid).forEach(b => {
+      if (favs.includes(Number(b.dataset.id))) b.setAttribute('aria-pressed', 'true');
+    });
+
+    sincronizarURL();
+  }
+
+  function filtrosActivos() {
+    return !!(state.tipo || state.depto || state.precio || state.q || state.semana || state.descuento || state.orden !== 'cierre');
+  }
+
+  function sincronizarURL() {
+    try {
+      const p = new URLSearchParams();
+      if (state.tipo) p.set('tipo', state.tipo.toLowerCase());
+      if (state.depto) p.set('departamento', state.depto);
+      if (state.precio) p.set('precio', state.precio);
+      if (state.orden !== 'cierre') p.set('orden', state.orden);
+      if (state.q) p.set('q', state.q);
+      if (state.semana) p.set('semana', '1');
+      if (state.descuento) p.set('descuento', '1');
+      const qs = p.toString();
+      history.replaceState(null, '', qs ? '?' + qs : location.pathname);
+    } catch (e) {}
+  }
+
+  $$('#chips .chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      $$('#chips .chip').forEach(c => c.setAttribute('aria-pressed', 'false'));
+      chip.setAttribute('aria-pressed', 'true');
+      state.tipo = chip.dataset.tipo;
+      state.visibles = PAGE;
+      render();
+    });
+  });
+
+  $('#q-semana').addEventListener('click', (e) => {
+    state.semana = !state.semana;
+    e.currentTarget.setAttribute('aria-pressed', state.semana ? 'true' : 'false');
+    state.visibles = PAGE;
+    render();
+  });
+  $('#q-descuento').addEventListener('click', (e) => {
+    state.descuento = !state.descuento;
+    e.currentTarget.setAttribute('aria-pressed', state.descuento ? 'true' : 'false');
+    state.visibles = PAGE;
+    render();
+  });
+
+  $('#f-depto').addEventListener('change', e => { state.depto = e.target.value; state.visibles = PAGE; render(); });
+  $('#f-precio').addEventListener('change', e => { state.precio = e.target.value; state.visibles = PAGE; render(); });
+  $('#f-orden').addEventListener('change', e => { state.orden = e.target.value; state.visibles = PAGE; render(); });
+
+  let t;
+  $('#f-buscar').addEventListener('input', e => {
+    clearTimeout(t);
+    t = setTimeout(() => { state.q = e.target.value.trim(); state.visibles = PAGE; render(); }, 180);
+  });
+
+  function limpiar() {
+    state.tipo = ''; state.depto = ''; state.precio = ''; state.q = ''; state.orden = 'cierre'; state.semana = false; state.descuento = false; state.visibles = PAGE;
+    $('#f-depto').value = ''; $('#f-precio').value = ''; $('#f-orden').value = 'cierre'; $('#f-buscar').value = '';
+    $$('#chips .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.tipo === '' ? 'true' : 'false'));
+    $('#q-semana').setAttribute('aria-pressed', 'false');
+    $('#q-descuento').setAttribute('aria-pressed', 'false');
+    render();
+  }
+  $('#limpiar').addEventListener('click', limpiar);
+  $('#reset-empty').addEventListener('click', limpiar);
+
+  $('#mas').addEventListener('click', () => { state.visibles += PAGE; render(); });
+
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('.fav');
+    if (!b) return;
+    e.preventDefault();
+    let favs = [];
+    try { favs = JSON.parse(localStorage.getItem('rj-favs') || '[]'); } catch (err) {}
+    const id = Number(b.dataset.id);
+    const i = favs.indexOf(id);
+    if (i >= 0) favs.splice(i, 1); else favs.push(id);
+    try { localStorage.setItem('rj-favs', JSON.stringify(favs)); } catch (err) {}
+    b.setAttribute('aria-pressed', i < 0 ? 'true' : 'false');
+  });
+
+  $('#hero-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    state.tipo = $('#hero-tipo').value;
+    state.depto = $('#hero-depto').value;
+    state.precio = $('#hero-precio').value;
+    state.visibles = PAGE;
+    $$('#chips .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.tipo === state.tipo ? 'true' : 'false'));
+    $('#f-depto').value = state.depto;
+    $('#f-precio').value = state.precio;
+    render();
+    $('#listado').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  // Restaurar filtros desde la URL
+  (function restaurar() {
+    try {
+      const p = new URLSearchParams(location.search);
+      if (p.get('tipo')) {
+        const map = { casa: 'Casa', apartamento: 'Apartamento', lote: 'Lote', finca: 'Finca' };
+        state.tipo = map[p.get('tipo')] || '';
+        $$('#chips .chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.tipo === state.tipo ? 'true' : 'false'));
+      }
+      if (p.get('departamento')) { state.depto = p.get('departamento'); $('#f-depto').value = state.depto; }
+      if (p.get('precio')) { state.precio = p.get('precio'); $('#f-precio').value = state.precio; }
+      if (p.get('orden')) { state.orden = p.get('orden'); $('#f-orden').value = state.orden; }
+      if (p.get('q')) { state.q = p.get('q'); $('#f-buscar').value = state.q; }
+      if (p.get('semana') === '1') { state.semana = true; $('#q-semana').setAttribute('aria-pressed', 'true'); }
+      if (p.get('descuento') === '1') { state.descuento = true; $('#q-descuento').setAttribute('aria-pressed', 'true'); }
+    } catch (e) {}
+  })();
+
+  render();
+})();
+</script>
+</body>
+</html>

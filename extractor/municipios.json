@@ -1,0 +1,3962 @@
+{
+ "abejorral": {
+  "ciudad": "Abejorral",
+  "departamento": "Antioquia"
+ },
+ "abrego": {
+  "ciudad": "Ábrego",
+  "departamento": "Norte de Santander"
+ },
+ "abriaqui": {
+  "ciudad": "Abriaquí",
+  "departamento": "Antioquia"
+ },
+ "acacias": {
+  "ciudad": "Acacías",
+  "departamento": "Meta"
+ },
+ "acandi": {
+  "ciudad": "Acandí",
+  "departamento": "Chocó"
+ },
+ "acevedo": {
+  "ciudad": "Acevedo",
+  "departamento": "Huila"
+ },
+ "achi": {
+  "ciudad": "Achí",
+  "departamento": "Bolívar"
+ },
+ "agrado": {
+  "ciudad": "Agrado",
+  "departamento": "Huila"
+ },
+ "agua de dios": {
+  "ciudad": "Agua de Dios",
+  "departamento": "Cundinamarca"
+ },
+ "aguachica": {
+  "ciudad": "Aguachica",
+  "departamento": "Cesar"
+ },
+ "aguada": {
+  "ciudad": "Aguada",
+  "departamento": "Santander"
+ },
+ "aguadas": {
+  "ciudad": "Aguadas",
+  "departamento": "Caldas"
+ },
+ "aguazul": {
+  "ciudad": "Aguazul",
+  "departamento": "Casanare"
+ },
+ "agustin codazzi": {
+  "ciudad": "Agustín Codazzi",
+  "departamento": "Cesar"
+ },
+ "aipe": {
+  "ciudad": "Aipe",
+  "departamento": "Huila"
+ },
+ "alban": {
+  "ciudad": "Albán",
+  "departamento": "Cundinamarca"
+ },
+ "alcala": {
+  "ciudad": "Alcalá",
+  "departamento": "Valle del Cauca"
+ },
+ "aldana": {
+  "ciudad": "Aldana",
+  "departamento": "Nariño"
+ },
+ "alejandria": {
+  "ciudad": "Alejandría",
+  "departamento": "Antioquia"
+ },
+ "algarrobo": {
+  "ciudad": "Algarrobo",
+  "departamento": "Magdalena"
+ },
+ "algeciras": {
+  "ciudad": "Algeciras",
+  "departamento": "Huila"
+ },
+ "almaguer": {
+  "ciudad": "Almaguer",
+  "departamento": "Cauca"
+ },
+ "almeida": {
+  "ciudad": "Almeida",
+  "departamento": "Boyacá"
+ },
+ "alpujarra": {
+  "ciudad": "Alpujarra",
+  "departamento": "Tolima"
+ },
+ "altamira": {
+  "ciudad": "Altamira",
+  "departamento": "Huila"
+ },
+ "alto baudo": {
+  "ciudad": "Alto Baudó",
+  "departamento": "Chocó"
+ },
+ "altos del rosario": {
+  "ciudad": "Altos del Rosario",
+  "departamento": "Bolívar"
+ },
+ "alvarado": {
+  "ciudad": "Alvarado",
+  "departamento": "Tolima"
+ },
+ "amaga": {
+  "ciudad": "Amagá",
+  "departamento": "Antioquia"
+ },
+ "amalfi": {
+  "ciudad": "Amalfi",
+  "departamento": "Antioquia"
+ },
+ "ambalema": {
+  "ciudad": "Ambalema",
+  "departamento": "Tolima"
+ },
+ "anapoima": {
+  "ciudad": "Anapoima",
+  "departamento": "Cundinamarca"
+ },
+ "ancuya": {
+  "ciudad": "Ancuyá",
+  "departamento": "Nariño"
+ },
+ "andalucia": {
+  "ciudad": "Andalucía",
+  "departamento": "Valle del Cauca"
+ },
+ "andes": {
+  "ciudad": "Andes",
+  "departamento": "Antioquia"
+ },
+ "angelopolis": {
+  "ciudad": "Angelópolis",
+  "departamento": "Antioquia"
+ },
+ "angostura": {
+  "ciudad": "Angostura",
+  "departamento": "Antioquia"
+ },
+ "anolaima": {
+  "ciudad": "Anolaima",
+  "departamento": "Cundinamarca"
+ },
+ "anori": {
+  "ciudad": "Anorí",
+  "departamento": "Antioquia"
+ },
+ "anserma": {
+  "ciudad": "Anserma",
+  "departamento": "Caldas"
+ },
+ "ansermanuevo": {
+  "ciudad": "Ansermanuevo",
+  "departamento": "Valle del Cauca"
+ },
+ "anza": {
+  "ciudad": "Anzá",
+  "departamento": "Antioquia"
+ },
+ "anzoategui": {
+  "ciudad": "Anzoátegui",
+  "departamento": "Tolima"
+ },
+ "apartado": {
+  "ciudad": "Apartadó",
+  "departamento": "Antioquia"
+ },
+ "apia": {
+  "ciudad": "Apía",
+  "departamento": "Risaralda"
+ },
+ "apulo": {
+  "ciudad": "Apulo",
+  "departamento": "Cundinamarca"
+ },
+ "aquitania": {
+  "ciudad": "Aquitania",
+  "departamento": "Boyacá"
+ },
+ "aracataca": {
+  "ciudad": "Aracataca",
+  "departamento": "Magdalena"
+ },
+ "aranzazu": {
+  "ciudad": "Aranzazu",
+  "departamento": "Caldas"
+ },
+ "aratoca": {
+  "ciudad": "Aratoca",
+  "departamento": "Santander"
+ },
+ "arauquita": {
+  "ciudad": "Arauquita",
+  "departamento": "Arauca"
+ },
+ "arbelaez": {
+  "ciudad": "Arbeláez",
+  "departamento": "Cundinamarca"
+ },
+ "arboleda": {
+  "ciudad": "Arboleda",
+  "departamento": "Nariño"
+ },
+ "arboledas": {
+  "ciudad": "Arboledas",
+  "departamento": "Norte de Santander"
+ },
+ "arboletes": {
+  "ciudad": "Arboletes",
+  "departamento": "Antioquia"
+ },
+ "arcabuco": {
+  "ciudad": "Arcabuco",
+  "departamento": "Boyacá"
+ },
+ "arenal": {
+  "ciudad": "Arenal",
+  "departamento": "Bolívar"
+ },
+ "ariguani": {
+  "ciudad": "Ariguaní",
+  "departamento": "Magdalena"
+ },
+ "arjona": {
+  "ciudad": "Arjona",
+  "departamento": "Bolívar"
+ },
+ "armenia": {
+  "ciudad": "Armenia",
+  "departamento": "Quindío"
+ },
+ "armero": {
+  "ciudad": "Armero",
+  "departamento": "Tolima"
+ },
+ "arroyohondo": {
+  "ciudad": "Arroyohondo",
+  "departamento": "Bolívar"
+ },
+ "astrea": {
+  "ciudad": "Astrea",
+  "departamento": "Cesar"
+ },
+ "ataco": {
+  "ciudad": "Ataco",
+  "departamento": "Tolima"
+ },
+ "ayapel": {
+  "ciudad": "Ayapel",
+  "departamento": "Córdoba"
+ },
+ "bagado": {
+  "ciudad": "Bagadó",
+  "departamento": "Chocó"
+ },
+ "bahia solano": {
+  "ciudad": "Bahía Solano",
+  "departamento": "Chocó"
+ },
+ "bajo baudo": {
+  "ciudad": "Bajo Baudó",
+  "departamento": "Chocó"
+ },
+ "balboa": {
+  "ciudad": "Balboa",
+  "departamento": "Cauca"
+ },
+ "baranoa": {
+  "ciudad": "Baranoa",
+  "departamento": "Atlántico"
+ },
+ "baraya": {
+  "ciudad": "Baraya",
+  "departamento": "Huila"
+ },
+ "barbacoas": {
+  "ciudad": "Barbacoas",
+  "departamento": "Nariño"
+ },
+ "barbosa": {
+  "ciudad": "Barbosa",
+  "departamento": "Antioquia"
+ },
+ "barichara": {
+  "ciudad": "Barichara",
+  "departamento": "Santander"
+ },
+ "barranca de upia": {
+  "ciudad": "Barranca de Upía",
+  "departamento": "Meta"
+ },
+ "barrancabermeja": {
+  "ciudad": "Barrancabermeja",
+  "departamento": "Santander"
+ },
+ "barrancas": {
+  "ciudad": "Barrancas",
+  "departamento": "La Guajira"
+ },
+ "barranco de loba": {
+  "ciudad": "Barranco de Loba",
+  "departamento": "Bolívar"
+ },
+ "barranquilla": {
+  "ciudad": "Barranquilla",
+  "departamento": "Atlántico"
+ },
+ "becerril": {
+  "ciudad": "Becerril",
+  "departamento": "Cesar"
+ },
+ "belalcazar": {
+  "ciudad": "Belalcázar",
+  "departamento": "Caldas"
+ },
+ "belen de los andaquies": {
+  "ciudad": "Belén de los Andaquíes",
+  "departamento": "Caquetá"
+ },
+ "belen de umbria": {
+  "ciudad": "Belén de Umbría",
+  "departamento": "Risaralda"
+ },
+ "bello": {
+  "ciudad": "Bello",
+  "departamento": "Antioquia"
+ },
+ "belmira": {
+  "ciudad": "Belmira",
+  "departamento": "Antioquia"
+ },
+ "beltran": {
+  "ciudad": "Beltrán",
+  "departamento": "Cundinamarca"
+ },
+ "berbeo": {
+  "ciudad": "Berbeo",
+  "departamento": "Boyacá"
+ },
+ "betania": {
+  "ciudad": "Betania",
+  "departamento": "Antioquia"
+ },
+ "beteitiva": {
+  "ciudad": "Betéitiva",
+  "departamento": "Boyacá"
+ },
+ "betulia": {
+  "ciudad": "Betulia",
+  "departamento": "Antioquia"
+ },
+ "bituima": {
+  "ciudad": "Bituima",
+  "departamento": "Cundinamarca"
+ },
+ "boavita": {
+  "ciudad": "Boavita",
+  "departamento": "Boyacá"
+ },
+ "bochalema": {
+  "ciudad": "Bochalema",
+  "departamento": "Norte de Santander"
+ },
+ "bogota": {
+  "ciudad": "Bogotá",
+  "departamento": "Bogotá D.C."
+ },
+ "bogota d c": {
+  "ciudad": "Bogotá",
+  "departamento": "Bogotá D.C."
+ },
+ "bojaca": {
+  "ciudad": "Bojacá",
+  "departamento": "Cundinamarca"
+ },
+ "bojaya": {
+  "ciudad": "Bojayá",
+  "departamento": "Chocó"
+ },
+ "bosconia": {
+  "ciudad": "Bosconia",
+  "departamento": "Cesar"
+ },
+ "boyaca": {
+  "ciudad": "Boyacá",
+  "departamento": "Boyacá"
+ },
+ "brazuelo de papayal": {
+  "ciudad": "Brazuelo de Papayal",
+  "departamento": "Bolívar"
+ },
+ "briceno": {
+  "ciudad": "Briceño",
+  "departamento": "Antioquia"
+ },
+ "bucaramanga": {
+  "ciudad": "Bucaramanga",
+  "departamento": "Santander"
+ },
+ "bucarasica": {
+  "ciudad": "Bucarasica",
+  "departamento": "Norte de Santander"
+ },
+ "buenaventura": {
+  "ciudad": "Buenaventura",
+  "departamento": "Valle del Cauca"
+ },
+ "buenos aires": {
+  "ciudad": "Buenos Aires",
+  "departamento": "Cauca"
+ },
+ "buesaco": {
+  "ciudad": "Buesaco",
+  "departamento": "Nariño"
+ },
+ "buga": {
+  "ciudad": "Buga",
+  "departamento": "Valle del Cauca"
+ },
+ "bugalagrande": {
+  "ciudad": "Bugalagrande",
+  "departamento": "Valle del Cauca"
+ },
+ "buritica": {
+  "ciudad": "Buriticá",
+  "departamento": "Antioquia"
+ },
+ "busbanza": {
+  "ciudad": "Busbanzá",
+  "departamento": "Boyacá"
+ },
+ "cabrera": {
+  "ciudad": "Cabrera",
+  "departamento": "Cundinamarca"
+ },
+ "cabuyaro": {
+  "ciudad": "Cabuyaro",
+  "departamento": "Meta"
+ },
+ "caceres": {
+  "ciudad": "Cáceres",
+  "departamento": "Antioquia"
+ },
+ "cachipay": {
+  "ciudad": "Cachipay",
+  "departamento": "Cundinamarca"
+ },
+ "cachira": {
+  "ciudad": "Cáchira",
+  "departamento": "Norte de Santander"
+ },
+ "cacota": {
+  "ciudad": "Cácota",
+  "departamento": "Norte de Santander"
+ },
+ "caicedo": {
+  "ciudad": "Caicedo",
+  "departamento": "Antioquia"
+ },
+ "caicedonia": {
+  "ciudad": "Caicedonia",
+  "departamento": "Valle del Cauca"
+ },
+ "caimito": {
+  "ciudad": "Caimito",
+  "departamento": "Sucre"
+ },
+ "cajamarca": {
+  "ciudad": "Cajamarca",
+  "departamento": "Tolima"
+ },
+ "cajibio": {
+  "ciudad": "Cajibío",
+  "departamento": "Cauca"
+ },
+ "cajica": {
+  "ciudad": "Cajicá",
+  "departamento": "Cundinamarca"
+ },
+ "calamar": {
+  "ciudad": "Calamar",
+  "departamento": "Bolívar"
+ },
+ "calarca": {
+  "ciudad": "Calarcá",
+  "departamento": "Quindío"
+ },
+ "caldono": {
+  "ciudad": "Caldono",
+  "departamento": "Cauca"
+ },
+ "cali": {
+  "ciudad": "Cali",
+  "departamento": "Valle del Cauca"
+ },
+ "california": {
+  "ciudad": "California",
+  "departamento": "Santander"
+ },
+ "calima": {
+  "ciudad": "Calima",
+  "departamento": "Valle del Cauca"
+ },
+ "caloto": {
+  "ciudad": "Caloto",
+  "departamento": "Cauca"
+ },
+ "campamento": {
+  "ciudad": "Campamento",
+  "departamento": "Antioquia"
+ },
+ "campo de la cruz": {
+  "ciudad": "Campo de la Cruz",
+  "departamento": "Atlántico"
+ },
+ "campoalegre": {
+  "ciudad": "Campoalegre",
+  "departamento": "Huila"
+ },
+ "campohermoso": {
+  "ciudad": "Campohermoso",
+  "departamento": "Boyacá"
+ },
+ "canalete": {
+  "ciudad": "Canalete",
+  "departamento": "Córdoba"
+ },
+ "canasgordas": {
+  "ciudad": "Cañasgordas",
+  "departamento": "Antioquia"
+ },
+ "candelaria": {
+  "ciudad": "Candelaria",
+  "departamento": "Atlántico"
+ },
+ "cantagallo": {
+  "ciudad": "Cantagallo",
+  "departamento": "Bolívar"
+ },
+ "canton de san pablo": {
+  "ciudad": "Cantón de San Pablo",
+  "departamento": "Chocó"
+ },
+ "caparrapi": {
+  "ciudad": "Caparrapí",
+  "departamento": "Cundinamarca"
+ },
+ "capitanejo": {
+  "ciudad": "Capitanejo",
+  "departamento": "Santander"
+ },
+ "caqueza": {
+  "ciudad": "Cáqueza",
+  "departamento": "Cundinamarca"
+ },
+ "caracoli": {
+  "ciudad": "Caracolí",
+  "departamento": "Antioquia"
+ },
+ "caramanta": {
+  "ciudad": "Caramanta",
+  "departamento": "Antioquia"
+ },
+ "carcasi": {
+  "ciudad": "Carcasí",
+  "departamento": "Santander"
+ },
+ "carepa": {
+  "ciudad": "Carepa",
+  "departamento": "Antioquia"
+ },
+ "carmen de apicala": {
+  "ciudad": "Carmen de Apicalá",
+  "departamento": "Tolima"
+ },
+ "carmen de carupa": {
+  "ciudad": "Carmen de Carupa",
+  "departamento": "Cundinamarca"
+ },
+ "carolina del principe": {
+  "ciudad": "Carolina del Príncipe",
+  "departamento": "Antioquia"
+ },
+ "cartagena": {
+  "ciudad": "Cartagena",
+  "departamento": "Bolívar"
+ },
+ "cartagena de indias": {
+  "ciudad": "Cartagena",
+  "departamento": "Bolívar"
+ },
+ "cartagena del chaira": {
+  "ciudad": "Cartagena del Chairá",
+  "departamento": "Caquetá"
+ },
+ "cartago": {
+  "ciudad": "Cartago",
+  "departamento": "Valle del Cauca"
+ },
+ "caruru": {
+  "ciudad": "Carurú",
+  "departamento": "Vaupés"
+ },
+ "casabianca": {
+  "ciudad": "Casabianca",
+  "departamento": "Tolima"
+ },
+ "castilla la nueva": {
+  "ciudad": "Castilla la Nueva",
+  "departamento": "Meta"
+ },
+ "caucasia": {
+  "ciudad": "Caucasia",
+  "departamento": "Antioquia"
+ },
+ "cepita": {
+  "ciudad": "Cepitá",
+  "departamento": "Santander"
+ },
+ "cerete": {
+  "ciudad": "Cereté",
+  "departamento": "Córdoba"
+ },
+ "cerinza": {
+  "ciudad": "Cerinza",
+  "departamento": "Boyacá"
+ },
+ "cerrito": {
+  "ciudad": "Cerrito",
+  "departamento": "Santander"
+ },
+ "cerro de san antonio": {
+  "ciudad": "Cerro de San Antonio",
+  "departamento": "Magdalena"
+ },
+ "certegui": {
+  "ciudad": "Cértegui",
+  "departamento": "Chocó"
+ },
+ "chachagui": {
+  "ciudad": "Chachagüí",
+  "departamento": "Nariño"
+ },
+ "chaguani": {
+  "ciudad": "Chaguaní",
+  "departamento": "Cundinamarca"
+ },
+ "chalan": {
+  "ciudad": "Chalán",
+  "departamento": "Sucre"
+ },
+ "chameza": {
+  "ciudad": "Chámeza",
+  "departamento": "Casanare"
+ },
+ "chaparral": {
+  "ciudad": "Chaparral",
+  "departamento": "Tolima"
+ },
+ "charala": {
+  "ciudad": "Charalá",
+  "departamento": "Santander"
+ },
+ "charta": {
+  "ciudad": "Charta",
+  "departamento": "Santander"
+ },
+ "chia": {
+  "ciudad": "Chía",
+  "departamento": "Cundinamarca"
+ },
+ "chibolo": {
+  "ciudad": "Chibolo",
+  "departamento": "Magdalena"
+ },
+ "chigorodo": {
+  "ciudad": "Chigorodó",
+  "departamento": "Antioquia"
+ },
+ "chima": {
+  "ciudad": "Chimá",
+  "departamento": "Córdoba"
+ },
+ "chimichagua": {
+  "ciudad": "Chimichagua",
+  "departamento": "Cesar"
+ },
+ "chinacota": {
+  "ciudad": "Chinácota",
+  "departamento": "Norte de Santander"
+ },
+ "chinavita": {
+  "ciudad": "Chinavita",
+  "departamento": "Boyacá"
+ },
+ "chinchina": {
+  "ciudad": "Chinchiná",
+  "departamento": "Caldas"
+ },
+ "chinu": {
+  "ciudad": "Chinú",
+  "departamento": "Córdoba"
+ },
+ "chipaque": {
+  "ciudad": "Chipaque",
+  "departamento": "Cundinamarca"
+ },
+ "chipata": {
+  "ciudad": "Chipatá",
+  "departamento": "Santander"
+ },
+ "chiquinquira": {
+  "ciudad": "Chiquinquirá",
+  "departamento": "Boyacá"
+ },
+ "chiquiza": {
+  "ciudad": "Chíquiza",
+  "departamento": "Boyacá"
+ },
+ "chiriguana": {
+  "ciudad": "Chiriguaná",
+  "departamento": "Cesar"
+ },
+ "chiscas": {
+  "ciudad": "Chiscas",
+  "departamento": "Boyacá"
+ },
+ "chita": {
+  "ciudad": "Chita",
+  "departamento": "Boyacá"
+ },
+ "chitaga": {
+  "ciudad": "Chitagá",
+  "departamento": "Norte de Santander"
+ },
+ "chitaraque": {
+  "ciudad": "Chitaraque",
+  "departamento": "Boyacá"
+ },
+ "chivata": {
+  "ciudad": "Chivatá",
+  "departamento": "Boyacá"
+ },
+ "chivor": {
+  "ciudad": "Chivor",
+  "departamento": "Boyacá"
+ },
+ "choachi": {
+  "ciudad": "Choachí",
+  "departamento": "Cundinamarca"
+ },
+ "choconta": {
+  "ciudad": "Chocontá",
+  "departamento": "Cundinamarca"
+ },
+ "cicuco": {
+  "ciudad": "Cicuco",
+  "departamento": "Bolívar"
+ },
+ "cienaga": {
+  "ciudad": "Ciénaga",
+  "departamento": "Magdalena"
+ },
+ "cienaga de oro": {
+  "ciudad": "Ciénaga de Oro",
+  "departamento": "Córdoba"
+ },
+ "cienega": {
+  "ciudad": "Ciénega",
+  "departamento": "Boyacá"
+ },
+ "cimitarra": {
+  "ciudad": "Cimitarra",
+  "departamento": "Santander"
+ },
+ "circasia": {
+  "ciudad": "Circasia",
+  "departamento": "Quindío"
+ },
+ "cisneros": {
+  "ciudad": "Cisneros",
+  "departamento": "Antioquia"
+ },
+ "ciudad bolivar": {
+  "ciudad": "Ciudad Bolívar",
+  "departamento": "Antioquia"
+ },
+ "clemencia": {
+  "ciudad": "Clemencia",
+  "departamento": "Bolívar"
+ },
+ "cocorna": {
+  "ciudad": "Cocorná",
+  "departamento": "Antioquia"
+ },
+ "coello": {
+  "ciudad": "Coello",
+  "departamento": "Tolima"
+ },
+ "cogua": {
+  "ciudad": "Cogua",
+  "departamento": "Cundinamarca"
+ },
+ "colon": {
+  "ciudad": "Colón",
+  "departamento": "Nariño"
+ },
+ "coloso": {
+  "ciudad": "Colosó",
+  "departamento": "Sucre"
+ },
+ "combita": {
+  "ciudad": "Cómbita",
+  "departamento": "Boyacá"
+ },
+ "concepcion": {
+  "ciudad": "Concepción",
+  "departamento": "Antioquia"
+ },
+ "condoto": {
+  "ciudad": "Condoto",
+  "departamento": "Chocó"
+ },
+ "confines": {
+  "ciudad": "Confines",
+  "departamento": "Santander"
+ },
+ "consaca": {
+  "ciudad": "Consacá",
+  "departamento": "Nariño"
+ },
+ "contadero": {
+  "ciudad": "Contadero",
+  "departamento": "Nariño"
+ },
+ "contratacion": {
+  "ciudad": "Contratación",
+  "departamento": "Santander"
+ },
+ "convencion": {
+  "ciudad": "Convención",
+  "departamento": "Norte de Santander"
+ },
+ "copacabana": {
+  "ciudad": "Copacabana",
+  "departamento": "Antioquia"
+ },
+ "coper": {
+  "ciudad": "Coper",
+  "departamento": "Boyacá"
+ },
+ "corinto": {
+  "ciudad": "Corinto",
+  "departamento": "Cauca"
+ },
+ "coromoro": {
+  "ciudad": "Coromoro",
+  "departamento": "Santander"
+ },
+ "corozal": {
+  "ciudad": "Corozal",
+  "departamento": "Sucre"
+ },
+ "corrales": {
+  "ciudad": "Corrales",
+  "departamento": "Boyacá"
+ },
+ "cota": {
+  "ciudad": "Cota",
+  "departamento": "Cundinamarca"
+ },
+ "cotorra": {
+  "ciudad": "Cotorra",
+  "departamento": "Córdoba"
+ },
+ "covarachia": {
+  "ciudad": "Covarachía",
+  "departamento": "Boyacá"
+ },
+ "covenas": {
+  "ciudad": "Coveñas",
+  "departamento": "Sucre"
+ },
+ "coyaima": {
+  "ciudad": "Coyaima",
+  "departamento": "Tolima"
+ },
+ "cravo norte": {
+  "ciudad": "Cravo Norte",
+  "departamento": "Arauca"
+ },
+ "cuaspud": {
+  "ciudad": "Cuaspud",
+  "departamento": "Nariño"
+ },
+ "cubara": {
+  "ciudad": "Cubará",
+  "departamento": "Boyacá"
+ },
+ "cubarral": {
+  "ciudad": "Cubarral",
+  "departamento": "Meta"
+ },
+ "cucaita": {
+  "ciudad": "Cucaita",
+  "departamento": "Boyacá"
+ },
+ "cucunuba": {
+  "ciudad": "Cucunubá",
+  "departamento": "Cundinamarca"
+ },
+ "cucuta": {
+  "ciudad": "Cúcuta",
+  "departamento": "Norte de Santander"
+ },
+ "cucutilla": {
+  "ciudad": "Cucutilla",
+  "departamento": "Norte de Santander"
+ },
+ "cuitiva": {
+  "ciudad": "Cuítiva",
+  "departamento": "Boyacá"
+ },
+ "cumaral": {
+  "ciudad": "Cumaral",
+  "departamento": "Meta"
+ },
+ "cumaribo": {
+  "ciudad": "Cumaribo",
+  "departamento": "Vichada"
+ },
+ "cumbal": {
+  "ciudad": "Cumbal",
+  "departamento": "Nariño"
+ },
+ "cumbitara": {
+  "ciudad": "Cumbitara",
+  "departamento": "Nariño"
+ },
+ "cunday": {
+  "ciudad": "Cunday",
+  "departamento": "Tolima"
+ },
+ "curillo": {
+  "ciudad": "Curillo",
+  "departamento": "Caquetá"
+ },
+ "curiti": {
+  "ciudad": "Curití",
+  "departamento": "Santander"
+ },
+ "curumani": {
+  "ciudad": "Curumaní",
+  "departamento": "Cesar"
+ },
+ "dabeiba": {
+  "ciudad": "Dabeiba",
+  "departamento": "Antioquia"
+ },
+ "dagua": {
+  "ciudad": "Dagua",
+  "departamento": "Valle del Cauca"
+ },
+ "dibulla": {
+  "ciudad": "Dibulla",
+  "departamento": "La Guajira"
+ },
+ "distraccion": {
+  "ciudad": "Distracción",
+  "departamento": "La Guajira"
+ },
+ "dolores": {
+  "ciudad": "Dolores",
+  "departamento": "Tolima"
+ },
+ "donmatias": {
+  "ciudad": "Donmatías",
+  "departamento": "Antioquia"
+ },
+ "dosquebradas": {
+  "ciudad": "Dosquebradas",
+  "departamento": "Risaralda"
+ },
+ "duitama": {
+  "ciudad": "Duitama",
+  "departamento": "Boyacá"
+ },
+ "durania": {
+  "ciudad": "Duranía",
+  "departamento": "Norte de Santander"
+ },
+ "ebejico": {
+  "ciudad": "Ebéjico",
+  "departamento": "Antioquia"
+ },
+ "el aguila": {
+  "ciudad": "El Águila",
+  "departamento": "Valle del Cauca"
+ },
+ "el atrato": {
+  "ciudad": "El Atrato",
+  "departamento": "Chocó"
+ },
+ "el bagre": {
+  "ciudad": "El Bagre",
+  "departamento": "Antioquia"
+ },
+ "el banco": {
+  "ciudad": "El Banco",
+  "departamento": "Magdalena"
+ },
+ "el cairo": {
+  "ciudad": "El Cairo",
+  "departamento": "Valle del Cauca"
+ },
+ "el calvario": {
+  "ciudad": "El Calvario",
+  "departamento": "Meta"
+ },
+ "el carmen de atrato": {
+  "ciudad": "El Carmen de Atrato",
+  "departamento": "Chocó"
+ },
+ "el carmen de bolivar": {
+  "ciudad": "El Carmen de Bolívar",
+  "departamento": "Bolívar"
+ },
+ "el carmen de chucuri": {
+  "ciudad": "El Carmen de Chucurí",
+  "departamento": "Santander"
+ },
+ "el carmen de viboral": {
+  "ciudad": "El Carmen de Viboral",
+  "departamento": "Antioquia"
+ },
+ "el carmen del darien": {
+  "ciudad": "El Carmen del Darién",
+  "departamento": "Chocó"
+ },
+ "el castillo": {
+  "ciudad": "El Castillo",
+  "departamento": "Meta"
+ },
+ "el cerrito": {
+  "ciudad": "El Cerrito",
+  "departamento": "Valle del Cauca"
+ },
+ "el charco": {
+  "ciudad": "El Charco",
+  "departamento": "Nariño"
+ },
+ "el cocuy": {
+  "ciudad": "El Cocuy",
+  "departamento": "Boyacá"
+ },
+ "el colegio": {
+  "ciudad": "El Colegio",
+  "departamento": "Cundinamarca"
+ },
+ "el copey": {
+  "ciudad": "El Copey",
+  "departamento": "Cesar"
+ },
+ "el doncello": {
+  "ciudad": "El Doncello",
+  "departamento": "Caquetá"
+ },
+ "el dorado": {
+  "ciudad": "El Dorado",
+  "departamento": "Meta"
+ },
+ "el dovio": {
+  "ciudad": "El Dovio",
+  "departamento": "Valle del Cauca"
+ },
+ "el espinal": {
+  "ciudad": "El Espinal",
+  "departamento": "Tolima"
+ },
+ "el espino": {
+  "ciudad": "El Espino",
+  "departamento": "Boyacá"
+ },
+ "el guacamayo": {
+  "ciudad": "El Guacamayo",
+  "departamento": "Santander"
+ },
+ "el guamo": {
+  "ciudad": "El Guamo",
+  "departamento": "Bolívar"
+ },
+ "el molino": {
+  "ciudad": "El Molino",
+  "departamento": "La Guajira"
+ },
+ "el paujil": {
+  "ciudad": "El Paujil",
+  "departamento": "Caquetá"
+ },
+ "el penol": {
+  "ciudad": "El Peñol",
+  "departamento": "Antioquia"
+ },
+ "el pinon": {
+  "ciudad": "El Piñón",
+  "departamento": "Magdalena"
+ },
+ "el pital": {
+  "ciudad": "El Pital",
+  "departamento": "Huila"
+ },
+ "el playon": {
+  "ciudad": "El Playón",
+  "departamento": "Santander"
+ },
+ "el reten": {
+  "ciudad": "El Retén",
+  "departamento": "Magdalena"
+ },
+ "el retiro": {
+  "ciudad": "El Retiro",
+  "departamento": "Antioquia"
+ },
+ "el retorno": {
+  "ciudad": "El Retorno",
+  "departamento": "Guaviare"
+ },
+ "el roble": {
+  "ciudad": "El Roble",
+  "departamento": "Sucre"
+ },
+ "el rosario": {
+  "ciudad": "El Rosario",
+  "departamento": "Nariño"
+ },
+ "el santuario": {
+  "ciudad": "El Santuario",
+  "departamento": "Antioquia"
+ },
+ "el socorro": {
+  "ciudad": "El Socorro",
+  "departamento": "Santander"
+ },
+ "el tablon": {
+  "ciudad": "El Tablón",
+  "departamento": "Nariño"
+ },
+ "el tarra": {
+  "ciudad": "El Tarra",
+  "departamento": "Norte de Santander"
+ },
+ "el zulia": {
+  "ciudad": "El Zulia",
+  "departamento": "Norte de Santander"
+ },
+ "elias": {
+  "ciudad": "Elías",
+  "departamento": "Huila"
+ },
+ "encino": {
+  "ciudad": "Encino",
+  "departamento": "Santander"
+ },
+ "enciso": {
+  "ciudad": "Enciso",
+  "departamento": "Santander"
+ },
+ "entrerrios": {
+  "ciudad": "Entrerríos",
+  "departamento": "Antioquia"
+ },
+ "envigado": {
+  "ciudad": "Envigado",
+  "departamento": "Antioquia"
+ },
+ "espinal": {
+  "ciudad": "El Espinal",
+  "departamento": "Tolima"
+ },
+ "facatativa": {
+  "ciudad": "Facatativá",
+  "departamento": "Cundinamarca"
+ },
+ "falan": {
+  "ciudad": "Falán",
+  "departamento": "Tolima"
+ },
+ "filadelfia": {
+  "ciudad": "Filadelfia",
+  "departamento": "Caldas"
+ },
+ "filandia": {
+  "ciudad": "Filandia",
+  "departamento": "Quindío"
+ },
+ "firavitoba": {
+  "ciudad": "Firavitoba",
+  "departamento": "Boyacá"
+ },
+ "flandes": {
+  "ciudad": "Flandes",
+  "departamento": "Tolima"
+ },
+ "florencia": {
+  "ciudad": "Florencia",
+  "departamento": "Caquetá"
+ },
+ "floresta": {
+  "ciudad": "Floresta",
+  "departamento": "Boyacá"
+ },
+ "florian": {
+  "ciudad": "Florián",
+  "departamento": "Santander"
+ },
+ "florida": {
+  "ciudad": "Florida",
+  "departamento": "Valle del Cauca"
+ },
+ "floridablanca": {
+  "ciudad": "Floridablanca",
+  "departamento": "Santander"
+ },
+ "fomeque": {
+  "ciudad": "Fómeque",
+  "departamento": "Cundinamarca"
+ },
+ "fonseca": {
+  "ciudad": "Fonseca",
+  "departamento": "La Guajira"
+ },
+ "fortul": {
+  "ciudad": "Fortul",
+  "departamento": "Arauca"
+ },
+ "fosca": {
+  "ciudad": "Fosca",
+  "departamento": "Cundinamarca"
+ },
+ "francisco pizarro": {
+  "ciudad": "Francisco Pizarro",
+  "departamento": "Nariño"
+ },
+ "fredonia": {
+  "ciudad": "Fredonia",
+  "departamento": "Antioquia"
+ },
+ "fresno": {
+  "ciudad": "Fresno",
+  "departamento": "Tolima"
+ },
+ "frontino": {
+  "ciudad": "Frontino",
+  "departamento": "Antioquia"
+ },
+ "fuente de oro": {
+  "ciudad": "Fuente de Oro",
+  "departamento": "Meta"
+ },
+ "fundacion": {
+  "ciudad": "Fundación",
+  "departamento": "Magdalena"
+ },
+ "funes": {
+  "ciudad": "Funes",
+  "departamento": "Nariño"
+ },
+ "funza": {
+  "ciudad": "Funza",
+  "departamento": "Cundinamarca"
+ },
+ "fuquene": {
+  "ciudad": "Fúquene",
+  "departamento": "Cundinamarca"
+ },
+ "fusagasuga": {
+  "ciudad": "Fusagasugá",
+  "departamento": "Cundinamarca"
+ },
+ "gachala": {
+  "ciudad": "Gachalá",
+  "departamento": "Cundinamarca"
+ },
+ "gachancipa": {
+  "ciudad": "Gachancipá",
+  "departamento": "Cundinamarca"
+ },
+ "gachantiva": {
+  "ciudad": "Gachantivá",
+  "departamento": "Boyacá"
+ },
+ "gacheta": {
+  "ciudad": "Gachetá",
+  "departamento": "Cundinamarca"
+ },
+ "galan": {
+  "ciudad": "Galán",
+  "departamento": "Santander"
+ },
+ "galapa": {
+  "ciudad": "Galapa",
+  "departamento": "Atlántico"
+ },
+ "galeras": {
+  "ciudad": "Galeras",
+  "departamento": "Sucre"
+ },
+ "gama": {
+  "ciudad": "Gama",
+  "departamento": "Cundinamarca"
+ },
+ "gamarra": {
+  "ciudad": "Gamarra",
+  "departamento": "Cesar"
+ },
+ "gambita": {
+  "ciudad": "Gámbita",
+  "departamento": "Santander"
+ },
+ "gameza": {
+  "ciudad": "Gámeza",
+  "departamento": "Boyacá"
+ },
+ "garagoa": {
+  "ciudad": "Garagoa",
+  "departamento": "Boyacá"
+ },
+ "garzon": {
+  "ciudad": "Garzón",
+  "departamento": "Huila"
+ },
+ "genova": {
+  "ciudad": "Génova",
+  "departamento": "Quindío"
+ },
+ "gigante": {
+  "ciudad": "Gigante",
+  "departamento": "Huila"
+ },
+ "ginebra": {
+  "ciudad": "Ginebra",
+  "departamento": "Valle del Cauca"
+ },
+ "giraldo": {
+  "ciudad": "Giraldo",
+  "departamento": "Antioquia"
+ },
+ "girardot": {
+  "ciudad": "Girardot",
+  "departamento": "Cundinamarca"
+ },
+ "girardota": {
+  "ciudad": "Girardota",
+  "departamento": "Antioquia"
+ },
+ "giron": {
+  "ciudad": "Girón",
+  "departamento": "Santander"
+ },
+ "gomez plata": {
+  "ciudad": "Gómez Plata",
+  "departamento": "Antioquia"
+ },
+ "gonzalez": {
+  "ciudad": "González",
+  "departamento": "Cesar"
+ },
+ "gramalote": {
+  "ciudad": "Gramalote",
+  "departamento": "Norte de Santander"
+ },
+ "granada": {
+  "ciudad": "Granada",
+  "departamento": "Meta"
+ },
+ "guaca": {
+  "ciudad": "Guaca",
+  "departamento": "Santander"
+ },
+ "guacamayas": {
+  "ciudad": "Guacamayas",
+  "departamento": "Boyacá"
+ },
+ "guacari": {
+  "ciudad": "Guacarí",
+  "departamento": "Valle del Cauca"
+ },
+ "guachene": {
+  "ciudad": "Guachené",
+  "departamento": "Cauca"
+ },
+ "guacheta": {
+  "ciudad": "Guachetá",
+  "departamento": "Cundinamarca"
+ },
+ "guachucal": {
+  "ciudad": "Guachucal",
+  "departamento": "Nariño"
+ },
+ "guadalajara de buga": {
+  "ciudad": "Buga",
+  "departamento": "Valle del Cauca"
+ },
+ "guadalupe": {
+  "ciudad": "Guadalupe",
+  "departamento": "Antioquia"
+ },
+ "guaduas": {
+  "ciudad": "Guaduas",
+  "departamento": "Cundinamarca"
+ },
+ "guaitarilla": {
+  "ciudad": "Guaitarilla",
+  "departamento": "Nariño"
+ },
+ "gualmatan": {
+  "ciudad": "Gualmatán",
+  "departamento": "Nariño"
+ },
+ "guamal": {
+  "ciudad": "Guamal",
+  "departamento": "Meta"
+ },
+ "guamo": {
+  "ciudad": "Guamo",
+  "departamento": "Tolima"
+ },
+ "guapi": {
+  "ciudad": "Guapí",
+  "departamento": "Cauca"
+ },
+ "guapota": {
+  "ciudad": "Guapotá",
+  "departamento": "Santander"
+ },
+ "guaranda": {
+  "ciudad": "Guaranda",
+  "departamento": "Sucre"
+ },
+ "guarne": {
+  "ciudad": "Guarne",
+  "departamento": "Antioquia"
+ },
+ "guasca": {
+  "ciudad": "Guasca",
+  "departamento": "Cundinamarca"
+ },
+ "guatape": {
+  "ciudad": "Guatapé",
+  "departamento": "Antioquia"
+ },
+ "guataqui": {
+  "ciudad": "Guataquí",
+  "departamento": "Cundinamarca"
+ },
+ "guatavita": {
+  "ciudad": "Guatavita",
+  "departamento": "Cundinamarca"
+ },
+ "guateque": {
+  "ciudad": "Guateque",
+  "departamento": "Boyacá"
+ },
+ "guatica": {
+  "ciudad": "Guática",
+  "departamento": "Risaralda"
+ },
+ "guavata": {
+  "ciudad": "Guavatá",
+  "departamento": "Santander"
+ },
+ "guayabal de siquima": {
+  "ciudad": "Guayabal de Síquima",
+  "departamento": "Cundinamarca"
+ },
+ "guayabetal": {
+  "ciudad": "Guayabetal",
+  "departamento": "Cundinamarca"
+ },
+ "guayata": {
+  "ciudad": "Guayatá",
+  "departamento": "Boyacá"
+ },
+ "guepsa": {
+  "ciudad": "Güepsa",
+  "departamento": "Santander"
+ },
+ "guican": {
+  "ciudad": "Güicán",
+  "departamento": "Boyacá"
+ },
+ "gutierrez": {
+  "ciudad": "Gutiérrez",
+  "departamento": "Cundinamarca"
+ },
+ "hacari": {
+  "ciudad": "Hacarí",
+  "departamento": "Norte de Santander"
+ },
+ "hatillo de loba": {
+  "ciudad": "Hatillo de Loba",
+  "departamento": "Bolívar"
+ },
+ "hato": {
+  "ciudad": "Hato",
+  "departamento": "Santander"
+ },
+ "hato corozal": {
+  "ciudad": "Hato Corozal",
+  "departamento": "Casanare"
+ },
+ "hatonuevo": {
+  "ciudad": "Hatonuevo",
+  "departamento": "La Guajira"
+ },
+ "heliconia": {
+  "ciudad": "Heliconia",
+  "departamento": "Antioquia"
+ },
+ "herran": {
+  "ciudad": "Herrán",
+  "departamento": "Norte de Santander"
+ },
+ "herveo": {
+  "ciudad": "Herveo",
+  "departamento": "Tolima"
+ },
+ "hispania": {
+  "ciudad": "Hispania",
+  "departamento": "Antioquia"
+ },
+ "hobo": {
+  "ciudad": "Hobo",
+  "departamento": "Huila"
+ },
+ "honda": {
+  "ciudad": "Honda",
+  "departamento": "Tolima"
+ },
+ "ibague": {
+  "ciudad": "Ibagué",
+  "departamento": "Tolima"
+ },
+ "icononzo": {
+  "ciudad": "Icononzo",
+  "departamento": "Tolima"
+ },
+ "iles": {
+  "ciudad": "Iles",
+  "departamento": "Nariño"
+ },
+ "imues": {
+  "ciudad": "Imués",
+  "departamento": "Nariño"
+ },
+ "inirida": {
+  "ciudad": "Inírida",
+  "departamento": "Guainía"
+ },
+ "inza": {
+  "ciudad": "Inzá",
+  "departamento": "Cauca"
+ },
+ "ipiales": {
+  "ciudad": "Ipiales",
+  "departamento": "Nariño"
+ },
+ "iquira": {
+  "ciudad": "Íquira",
+  "departamento": "Huila"
+ },
+ "isnos": {
+  "ciudad": "Isnos",
+  "departamento": "Huila"
+ },
+ "istmina": {
+  "ciudad": "Istmina",
+  "departamento": "Chocó"
+ },
+ "itagui": {
+  "ciudad": "Itagüí",
+  "departamento": "Antioquia"
+ },
+ "ituango": {
+  "ciudad": "Ituango",
+  "departamento": "Antioquia"
+ },
+ "iza": {
+  "ciudad": "Iza",
+  "departamento": "Boyacá"
+ },
+ "jambalo": {
+  "ciudad": "Jambaló",
+  "departamento": "Cauca"
+ },
+ "jamundi": {
+  "ciudad": "Jamundí",
+  "departamento": "Valle del Cauca"
+ },
+ "jardin": {
+  "ciudad": "Jardín",
+  "departamento": "Antioquia"
+ },
+ "jenesano": {
+  "ciudad": "Jenesano",
+  "departamento": "Boyacá"
+ },
+ "jerico": {
+  "ciudad": "Jericó",
+  "departamento": "Antioquia"
+ },
+ "jerusalen": {
+  "ciudad": "Jerusalén",
+  "departamento": "Cundinamarca"
+ },
+ "jesus maria": {
+  "ciudad": "Jesús María",
+  "departamento": "Santander"
+ },
+ "jordan": {
+  "ciudad": "Jordán",
+  "departamento": "Santander"
+ },
+ "juan de acosta": {
+  "ciudad": "Juan de Acosta",
+  "departamento": "Atlántico"
+ },
+ "junin": {
+  "ciudad": "Junín",
+  "departamento": "Cundinamarca"
+ },
+ "jurado": {
+  "ciudad": "Juradó",
+  "departamento": "Chocó"
+ },
+ "la apartada": {
+  "ciudad": "La Apartada",
+  "departamento": "Córdoba"
+ },
+ "la argentina": {
+  "ciudad": "La Argentina",
+  "departamento": "Huila"
+ },
+ "la belleza": {
+  "ciudad": "La Belleza",
+  "departamento": "Santander"
+ },
+ "la calera": {
+  "ciudad": "La Calera",
+  "departamento": "Cundinamarca"
+ },
+ "la capilla": {
+  "ciudad": "La Capilla",
+  "departamento": "Boyacá"
+ },
+ "la ceja": {
+  "ciudad": "La Ceja",
+  "departamento": "Antioquia"
+ },
+ "la celia": {
+  "ciudad": "La Celia",
+  "departamento": "Risaralda"
+ },
+ "la cruz": {
+  "ciudad": "La Cruz",
+  "departamento": "Nariño"
+ },
+ "la cumbre": {
+  "ciudad": "La Cumbre",
+  "departamento": "Valle del Cauca"
+ },
+ "la dorada": {
+  "ciudad": "La Dorada",
+  "departamento": "Caldas"
+ },
+ "la esperanza": {
+  "ciudad": "La Esperanza",
+  "departamento": "Norte de Santander"
+ },
+ "la estrella": {
+  "ciudad": "La Estrella",
+  "departamento": "Antioquia"
+ },
+ "la florida": {
+  "ciudad": "La Florida",
+  "departamento": "Nariño"
+ },
+ "la gloria (cesar)": {
+  "ciudad": "La Gloria (Cesar)",
+  "departamento": "Cesar"
+ },
+ "la jagua de ibirico": {
+  "ciudad": "La Jagua de Ibirico",
+  "departamento": "Cesar"
+ },
+ "la jagua del pilar": {
+  "ciudad": "La Jagua del Pilar",
+  "departamento": "La Guajira"
+ },
+ "la llanada": {
+  "ciudad": "La Llanada",
+  "departamento": "Nariño"
+ },
+ "la macarena": {
+  "ciudad": "La Macarena",
+  "departamento": "Meta"
+ },
+ "la merced": {
+  "ciudad": "La Merced",
+  "departamento": "Caldas"
+ },
+ "la mesa": {
+  "ciudad": "La Mesa",
+  "departamento": "Cundinamarca"
+ },
+ "la montanita": {
+  "ciudad": "La Montañita",
+  "departamento": "Caquetá"
+ },
+ "la palma": {
+  "ciudad": "La Palma",
+  "departamento": "Cundinamarca"
+ },
+ "la pena": {
+  "ciudad": "La Peña",
+  "departamento": "Cundinamarca"
+ },
+ "la pintada": {
+  "ciudad": "La Pintada",
+  "departamento": "Antioquia"
+ },
+ "la plata": {
+  "ciudad": "La Plata",
+  "departamento": "Huila"
+ },
+ "la playa de belen": {
+  "ciudad": "La Playa de Belén",
+  "departamento": "Norte de Santander"
+ },
+ "la salina": {
+  "ciudad": "La Salina",
+  "departamento": "Casanare"
+ },
+ "la sierra": {
+  "ciudad": "La Sierra",
+  "departamento": "Cauca"
+ },
+ "la tebaida": {
+  "ciudad": "La Tebaida",
+  "departamento": "Quindío"
+ },
+ "la tola": {
+  "ciudad": "La Tola",
+  "departamento": "Nariño"
+ },
+ "la uribe": {
+  "ciudad": "La Uribe",
+  "departamento": "Meta"
+ },
+ "la uvita": {
+  "ciudad": "La Uvita",
+  "departamento": "Boyacá"
+ },
+ "la virginia": {
+  "ciudad": "La Virginia",
+  "departamento": "Risaralda"
+ },
+ "labateca": {
+  "ciudad": "Labateca",
+  "departamento": "Norte de Santander"
+ },
+ "labranzagrande": {
+  "ciudad": "Labranzagrande",
+  "departamento": "Boyacá"
+ },
+ "landazuri": {
+  "ciudad": "Landázuri",
+  "departamento": "Santander"
+ },
+ "lebrija": {
+  "ciudad": "Lebrija",
+  "departamento": "Santander"
+ },
+ "leiva": {
+  "ciudad": "Leiva",
+  "departamento": "Nariño"
+ },
+ "lejanias": {
+  "ciudad": "Lejanías",
+  "departamento": "Meta"
+ },
+ "lenguazaque": {
+  "ciudad": "Lenguazaque",
+  "departamento": "Cundinamarca"
+ },
+ "lerida": {
+  "ciudad": "Lérida",
+  "departamento": "Tolima"
+ },
+ "leticia": {
+  "ciudad": "Leticia",
+  "departamento": "Amazonas"
+ },
+ "libano": {
+  "ciudad": "Líbano",
+  "departamento": "Tolima"
+ },
+ "liborina": {
+  "ciudad": "Liborina",
+  "departamento": "Antioquia"
+ },
+ "linares": {
+  "ciudad": "Linares",
+  "departamento": "Nariño"
+ },
+ "litoral de san juan": {
+  "ciudad": "Litoral de San Juan",
+  "departamento": "Chocó"
+ },
+ "lloro": {
+  "ciudad": "Lloró",
+  "departamento": "Chocó"
+ },
+ "lopez de micay": {
+  "ciudad": "López de Micay",
+  "departamento": "Cauca"
+ },
+ "lorica": {
+  "ciudad": "Lorica",
+  "departamento": "Córdoba"
+ },
+ "los andes": {
+  "ciudad": "Los Andes",
+  "departamento": "Nariño"
+ },
+ "los cordobas": {
+  "ciudad": "Los Córdobas",
+  "departamento": "Córdoba"
+ },
+ "los palmitos": {
+  "ciudad": "Los Palmitos",
+  "departamento": "Sucre"
+ },
+ "los patios": {
+  "ciudad": "Los Patios",
+  "departamento": "Norte de Santander"
+ },
+ "los santos": {
+  "ciudad": "Los Santos",
+  "departamento": "Santander"
+ },
+ "lourdes": {
+  "ciudad": "Lourdes",
+  "departamento": "Norte de Santander"
+ },
+ "luruaco": {
+  "ciudad": "Luruaco",
+  "departamento": "Atlántico"
+ },
+ "macanal": {
+  "ciudad": "Macanal",
+  "departamento": "Boyacá"
+ },
+ "macaravita": {
+  "ciudad": "Macaravita",
+  "departamento": "Santander"
+ },
+ "maceo": {
+  "ciudad": "Maceo",
+  "departamento": "Antioquia"
+ },
+ "macheta": {
+  "ciudad": "Machetá",
+  "departamento": "Cundinamarca"
+ },
+ "madrid": {
+  "ciudad": "Madrid",
+  "departamento": "Cundinamarca"
+ },
+ "magangue": {
+  "ciudad": "Magangué",
+  "departamento": "Bolívar"
+ },
+ "magui payan": {
+  "ciudad": "Magüí Payán",
+  "departamento": "Nariño"
+ },
+ "mahates": {
+  "ciudad": "Mahates",
+  "departamento": "Bolívar"
+ },
+ "maicao": {
+  "ciudad": "Maicao",
+  "departamento": "La Guajira"
+ },
+ "majagual": {
+  "ciudad": "Majagual",
+  "departamento": "Sucre"
+ },
+ "malaga": {
+  "ciudad": "Málaga",
+  "departamento": "Santander"
+ },
+ "malambo": {
+  "ciudad": "Malambo",
+  "departamento": "Atlántico"
+ },
+ "mallama": {
+  "ciudad": "Mallama",
+  "departamento": "Nariño"
+ },
+ "manati": {
+  "ciudad": "Manatí",
+  "departamento": "Atlántico"
+ },
+ "manaure": {
+  "ciudad": "Manaure",
+  "departamento": "La Guajira"
+ },
+ "manaure balcon del cesar": {
+  "ciudad": "Manaure Balcón del Cesar",
+  "departamento": "Cesar"
+ },
+ "mani": {
+  "ciudad": "Maní",
+  "departamento": "Casanare"
+ },
+ "manizales": {
+  "ciudad": "Manizales",
+  "departamento": "Caldas"
+ },
+ "manta": {
+  "ciudad": "Manta",
+  "departamento": "Cundinamarca"
+ },
+ "manzanares": {
+  "ciudad": "Manzanares",
+  "departamento": "Caldas"
+ },
+ "mapiripan": {
+  "ciudad": "Mapiripán",
+  "departamento": "Meta"
+ },
+ "margarita": {
+  "ciudad": "Margarita",
+  "departamento": "Bolívar"
+ },
+ "maria la baja": {
+  "ciudad": "María la Baja",
+  "departamento": "Bolívar"
+ },
+ "marinilla": {
+  "ciudad": "Marinilla",
+  "departamento": "Antioquia"
+ },
+ "maripi": {
+  "ciudad": "Maripí",
+  "departamento": "Boyacá"
+ },
+ "mariquita": {
+  "ciudad": "Mariquita",
+  "departamento": "Tolima"
+ },
+ "marmato": {
+  "ciudad": "Marmato",
+  "departamento": "Caldas"
+ },
+ "marquetalia": {
+  "ciudad": "Marquetalia",
+  "departamento": "Caldas"
+ },
+ "marsella": {
+  "ciudad": "Marsella",
+  "departamento": "Risaralda"
+ },
+ "marulanda": {
+  "ciudad": "Marulanda",
+  "departamento": "Caldas"
+ },
+ "matanza": {
+  "ciudad": "Matanza",
+  "departamento": "Santander"
+ },
+ "medellin": {
+  "ciudad": "Medellín",
+  "departamento": "Antioquia"
+ },
+ "medina": {
+  "ciudad": "Medina",
+  "departamento": "Cundinamarca"
+ },
+ "medio atrato": {
+  "ciudad": "Medio Atrato",
+  "departamento": "Chocó"
+ },
+ "medio baudo": {
+  "ciudad": "Medio Baudó",
+  "departamento": "Chocó"
+ },
+ "medio san juan": {
+  "ciudad": "Medio San Juan",
+  "departamento": "Chocó"
+ },
+ "melgar": {
+  "ciudad": "Melgar",
+  "departamento": "Tolima"
+ },
+ "mercaderes": {
+  "ciudad": "Mercaderes",
+  "departamento": "Cauca"
+ },
+ "mesetas": {
+  "ciudad": "Mesetas",
+  "departamento": "Meta"
+ },
+ "milan": {
+  "ciudad": "Milán",
+  "departamento": "Caquetá"
+ },
+ "miraflores": {
+  "ciudad": "Miraflores",
+  "departamento": "Boyacá"
+ },
+ "miranda": {
+  "ciudad": "Miranda",
+  "departamento": "Cauca"
+ },
+ "mistrato": {
+  "ciudad": "Mistrató",
+  "departamento": "Risaralda"
+ },
+ "mitu": {
+  "ciudad": "Mitú",
+  "departamento": "Vaupés"
+ },
+ "mocoa": {
+  "ciudad": "Mocoa",
+  "departamento": "Putumayo"
+ },
+ "mogotes": {
+  "ciudad": "Mogotes",
+  "departamento": "Santander"
+ },
+ "molagavita": {
+  "ciudad": "Molagavita",
+  "departamento": "Santander"
+ },
+ "momil": {
+  "ciudad": "Momil",
+  "departamento": "Córdoba"
+ },
+ "mompos": {
+  "ciudad": "Mompós",
+  "departamento": "Bolívar"
+ },
+ "mongua": {
+  "ciudad": "Mongua",
+  "departamento": "Boyacá"
+ },
+ "mongui": {
+  "ciudad": "Monguí",
+  "departamento": "Boyacá"
+ },
+ "moniquira": {
+  "ciudad": "Moniquirá",
+  "departamento": "Boyacá"
+ },
+ "monitos": {
+  "ciudad": "Moñitos",
+  "departamento": "Córdoba"
+ },
+ "montebello": {
+  "ciudad": "Montebello",
+  "departamento": "Antioquia"
+ },
+ "montecristo": {
+  "ciudad": "Montecristo",
+  "departamento": "Bolívar"
+ },
+ "montelibano": {
+  "ciudad": "Montelíbano",
+  "departamento": "Córdoba"
+ },
+ "montenegro": {
+  "ciudad": "Montenegro",
+  "departamento": "Quindío"
+ },
+ "monteria": {
+  "ciudad": "Montería",
+  "departamento": "Córdoba"
+ },
+ "monterrey": {
+  "ciudad": "Monterrey",
+  "departamento": "Casanare"
+ },
+ "morales": {
+  "ciudad": "Morales",
+  "departamento": "Bolívar"
+ },
+ "morelia": {
+  "ciudad": "Morelia",
+  "departamento": "Caquetá"
+ },
+ "morroa": {
+  "ciudad": "Morroa",
+  "departamento": "Sucre"
+ },
+ "mosquera": {
+  "ciudad": "Mosquera",
+  "departamento": "Cundinamarca"
+ },
+ "motavita": {
+  "ciudad": "Motavita",
+  "departamento": "Boyacá"
+ },
+ "murillo": {
+  "ciudad": "Murillo",
+  "departamento": "Tolima"
+ },
+ "murindo": {
+  "ciudad": "Murindó",
+  "departamento": "Antioquia"
+ },
+ "mutata": {
+  "ciudad": "Mutatá",
+  "departamento": "Antioquia"
+ },
+ "mutiscua": {
+  "ciudad": "Mutiscua",
+  "departamento": "Norte de Santander"
+ },
+ "muzo": {
+  "ciudad": "Muzo",
+  "departamento": "Boyacá"
+ },
+ "nataga": {
+  "ciudad": "Nátaga",
+  "departamento": "Huila"
+ },
+ "natagaima": {
+  "ciudad": "Natagaima",
+  "departamento": "Tolima"
+ },
+ "nechi": {
+  "ciudad": "Nechí",
+  "departamento": "Antioquia"
+ },
+ "necocli": {
+  "ciudad": "Necoclí",
+  "departamento": "Antioquia"
+ },
+ "neira": {
+  "ciudad": "Neira",
+  "departamento": "Caldas"
+ },
+ "neiva": {
+  "ciudad": "Neiva",
+  "departamento": "Huila"
+ },
+ "nemocon": {
+  "ciudad": "Nemocón",
+  "departamento": "Cundinamarca"
+ },
+ "nilo": {
+  "ciudad": "Nilo",
+  "departamento": "Cundinamarca"
+ },
+ "nimaima": {
+  "ciudad": "Nimaima",
+  "departamento": "Cundinamarca"
+ },
+ "nobsa": {
+  "ciudad": "Nobsa",
+  "departamento": "Boyacá"
+ },
+ "nocaima": {
+  "ciudad": "Nocaima",
+  "departamento": "Cundinamarca"
+ },
+ "norcasia": {
+  "ciudad": "Norcasia",
+  "departamento": "Caldas"
+ },
+ "norosi": {
+  "ciudad": "Norosí",
+  "departamento": "Bolívar"
+ },
+ "novita": {
+  "ciudad": "Nóvita",
+  "departamento": "Chocó"
+ },
+ "nueva granada": {
+  "ciudad": "Nueva Granada",
+  "departamento": "Magdalena"
+ },
+ "nuevo colon": {
+  "ciudad": "Nuevo Colón",
+  "departamento": "Boyacá"
+ },
+ "nunchia": {
+  "ciudad": "Nunchía",
+  "departamento": "Casanare"
+ },
+ "nuqui": {
+  "ciudad": "Nuquí",
+  "departamento": "Chocó"
+ },
+ "obando": {
+  "ciudad": "Obando",
+  "departamento": "Valle del Cauca"
+ },
+ "ocamonte": {
+  "ciudad": "Ocamonte",
+  "departamento": "Santander"
+ },
+ "ocana": {
+  "ciudad": "Ocaña",
+  "departamento": "Norte de Santander"
+ },
+ "oiba": {
+  "ciudad": "Oiba",
+  "departamento": "Santander"
+ },
+ "oicata": {
+  "ciudad": "Oicatá",
+  "departamento": "Boyacá"
+ },
+ "olaya": {
+  "ciudad": "Olaya",
+  "departamento": "Antioquia"
+ },
+ "olaya herrera": {
+  "ciudad": "Olaya Herrera",
+  "departamento": "Nariño"
+ },
+ "onzaga": {
+  "ciudad": "Onzaga",
+  "departamento": "Santander"
+ },
+ "oporapa": {
+  "ciudad": "Oporapa",
+  "departamento": "Huila"
+ },
+ "orito": {
+  "ciudad": "Orito",
+  "departamento": "Putumayo"
+ },
+ "orocue": {
+  "ciudad": "Orocué",
+  "departamento": "Casanare"
+ },
+ "ortega": {
+  "ciudad": "Ortega",
+  "departamento": "Tolima"
+ },
+ "ospina": {
+  "ciudad": "Ospina",
+  "departamento": "Nariño"
+ },
+ "otanche": {
+  "ciudad": "Otanche",
+  "departamento": "Boyacá"
+ },
+ "ovejas": {
+  "ciudad": "Ovejas",
+  "departamento": "Sucre"
+ },
+ "pachavita": {
+  "ciudad": "Pachavita",
+  "departamento": "Boyacá"
+ },
+ "pacho": {
+  "ciudad": "Pacho",
+  "departamento": "Cundinamarca"
+ },
+ "pacora": {
+  "ciudad": "Pácora",
+  "departamento": "Caldas"
+ },
+ "padilla": {
+  "ciudad": "Padilla",
+  "departamento": "Cauca"
+ },
+ "paez": {
+  "ciudad": "Páez",
+  "departamento": "Boyacá"
+ },
+ "paicol": {
+  "ciudad": "Paicol",
+  "departamento": "Huila"
+ },
+ "pailitas": {
+  "ciudad": "Pailitas",
+  "departamento": "Cesar"
+ },
+ "paime": {
+  "ciudad": "Paime",
+  "departamento": "Cundinamarca"
+ },
+ "paipa": {
+  "ciudad": "Paipa",
+  "departamento": "Boyacá"
+ },
+ "pajarito": {
+  "ciudad": "Pajarito",
+  "departamento": "Boyacá"
+ },
+ "palermo": {
+  "ciudad": "Palermo",
+  "departamento": "Huila"
+ },
+ "palestina": {
+  "ciudad": "Palestina",
+  "departamento": "Caldas"
+ },
+ "palmar": {
+  "ciudad": "Palmar",
+  "departamento": "Santander"
+ },
+ "palmar de varela": {
+  "ciudad": "Palmar de Varela",
+  "departamento": "Atlántico"
+ },
+ "palmas del socorro": {
+  "ciudad": "Palmas del Socorro",
+  "departamento": "Santander"
+ },
+ "palmira": {
+  "ciudad": "Palmira",
+  "departamento": "Valle del Cauca"
+ },
+ "palocabildo": {
+  "ciudad": "Palocabildo",
+  "departamento": "Tolima"
+ },
+ "pamplona": {
+  "ciudad": "Pamplona",
+  "departamento": "Norte de Santander"
+ },
+ "pamplonita": {
+  "ciudad": "Pamplonita",
+  "departamento": "Norte de Santander"
+ },
+ "pandi": {
+  "ciudad": "Pandi",
+  "departamento": "Cundinamarca"
+ },
+ "panqueba": {
+  "ciudad": "Panqueba",
+  "departamento": "Boyacá"
+ },
+ "paramo": {
+  "ciudad": "Páramo",
+  "departamento": "Santander"
+ },
+ "paratebueno": {
+  "ciudad": "Paratebueno",
+  "departamento": "Cundinamarca"
+ },
+ "pasca": {
+  "ciudad": "Pasca",
+  "departamento": "Cundinamarca"
+ },
+ "pasto": {
+  "ciudad": "Pasto",
+  "departamento": "Nariño"
+ },
+ "patia": {
+  "ciudad": "Patía",
+  "departamento": "Cauca"
+ },
+ "pauna": {
+  "ciudad": "Pauna",
+  "departamento": "Boyacá"
+ },
+ "paya": {
+  "ciudad": "Paya",
+  "departamento": "Boyacá"
+ },
+ "paz de ariporo": {
+  "ciudad": "Paz de Ariporo",
+  "departamento": "Casanare"
+ },
+ "paz del rio": {
+  "ciudad": "Paz del Río",
+  "departamento": "Boyacá"
+ },
+ "pedraza": {
+  "ciudad": "Pedraza",
+  "departamento": "Magdalena"
+ },
+ "pelaya": {
+  "ciudad": "Pelaya",
+  "departamento": "Cesar"
+ },
+ "pensilvania": {
+  "ciudad": "Pensilvania",
+  "departamento": "Caldas"
+ },
+ "peque": {
+  "ciudad": "Peque",
+  "departamento": "Antioquia"
+ },
+ "pereira": {
+  "ciudad": "Pereira",
+  "departamento": "Risaralda"
+ },
+ "pesca": {
+  "ciudad": "Pesca",
+  "departamento": "Boyacá"
+ },
+ "piamonte": {
+  "ciudad": "Piamonte",
+  "departamento": "Cauca"
+ },
+ "piedecuesta": {
+  "ciudad": "Piedecuesta",
+  "departamento": "Santander"
+ },
+ "piedras": {
+  "ciudad": "Piedras",
+  "departamento": "Tolima"
+ },
+ "piendamo": {
+  "ciudad": "Piendamó",
+  "departamento": "Cauca"
+ },
+ "pijao": {
+  "ciudad": "Pijao",
+  "departamento": "Quindío"
+ },
+ "pijino del carmen": {
+  "ciudad": "Pijiño del Carmen",
+  "departamento": "Magdalena"
+ },
+ "pinchote": {
+  "ciudad": "Pinchote",
+  "departamento": "Santander"
+ },
+ "pinillos": {
+  "ciudad": "Pinillos",
+  "departamento": "Bolívar"
+ },
+ "piojo": {
+  "ciudad": "Piojó",
+  "departamento": "Atlántico"
+ },
+ "pisba": {
+  "ciudad": "Pisba",
+  "departamento": "Boyacá"
+ },
+ "pitalito": {
+  "ciudad": "Pitalito",
+  "departamento": "Huila"
+ },
+ "pivijay": {
+  "ciudad": "Pivijay",
+  "departamento": "Magdalena"
+ },
+ "planadas": {
+  "ciudad": "Planadas",
+  "departamento": "Tolima"
+ },
+ "planeta rica": {
+  "ciudad": "Planeta Rica",
+  "departamento": "Córdoba"
+ },
+ "plato": {
+  "ciudad": "Plato",
+  "departamento": "Magdalena"
+ },
+ "policarpa": {
+  "ciudad": "Policarpa",
+  "departamento": "Nariño"
+ },
+ "polonuevo": {
+  "ciudad": "Polonuevo",
+  "departamento": "Atlántico"
+ },
+ "ponedera": {
+  "ciudad": "Ponedera",
+  "departamento": "Atlántico"
+ },
+ "popayan": {
+  "ciudad": "Popayán",
+  "departamento": "Cauca"
+ },
+ "pore": {
+  "ciudad": "Pore",
+  "departamento": "Casanare"
+ },
+ "potosi": {
+  "ciudad": "Potosí",
+  "departamento": "Nariño"
+ },
+ "pradera": {
+  "ciudad": "Pradera",
+  "departamento": "Valle del Cauca"
+ },
+ "prado": {
+  "ciudad": "Prado",
+  "departamento": "Tolima"
+ },
+ "providencia y santa catalina islas": {
+  "ciudad": "Providencia y Santa Catalina Islas",
+  "departamento": "San Andrés y Providencia"
+ },
+ "pueblo bello": {
+  "ciudad": "Pueblo Bello",
+  "departamento": "Cesar"
+ },
+ "pueblo nuevo": {
+  "ciudad": "Pueblo Nuevo",
+  "departamento": "Córdoba"
+ },
+ "pueblo rico": {
+  "ciudad": "Pueblo Rico",
+  "departamento": "Risaralda"
+ },
+ "pueblo viejo": {
+  "ciudad": "Pueblo Viejo",
+  "departamento": "Magdalena"
+ },
+ "pueblorrico": {
+  "ciudad": "Pueblorrico",
+  "departamento": "Antioquia"
+ },
+ "puente nacional": {
+  "ciudad": "Puente Nacional",
+  "departamento": "Santander"
+ },
+ "puerres": {
+  "ciudad": "Puerres",
+  "departamento": "Nariño"
+ },
+ "puerto asis": {
+  "ciudad": "Puerto Asís",
+  "departamento": "Putumayo"
+ },
+ "puerto berrio": {
+  "ciudad": "Puerto Berrío",
+  "departamento": "Antioquia"
+ },
+ "puerto boyaca": {
+  "ciudad": "Puerto Boyacá",
+  "departamento": "Boyacá"
+ },
+ "puerto caicedo": {
+  "ciudad": "Puerto Caicedo",
+  "departamento": "Putumayo"
+ },
+ "puerto carreno": {
+  "ciudad": "Puerto Carreño",
+  "departamento": "Vichada"
+ },
+ "puerto colombia": {
+  "ciudad": "Puerto Colombia",
+  "departamento": "Atlántico"
+ },
+ "puerto concordia": {
+  "ciudad": "Puerto Concordia",
+  "departamento": "Meta"
+ },
+ "puerto escondido": {
+  "ciudad": "Puerto Escondido",
+  "departamento": "Córdoba"
+ },
+ "puerto gaitan": {
+  "ciudad": "Puerto Gaitán",
+  "departamento": "Meta"
+ },
+ "puerto guzman": {
+  "ciudad": "Puerto Guzmán",
+  "departamento": "Putumayo"
+ },
+ "puerto leguizamo": {
+  "ciudad": "Puerto Leguízamo",
+  "departamento": "Putumayo"
+ },
+ "puerto libertador": {
+  "ciudad": "Puerto Libertador",
+  "departamento": "Córdoba"
+ },
+ "puerto lleras": {
+  "ciudad": "Puerto Lleras",
+  "departamento": "Meta"
+ },
+ "puerto lopez": {
+  "ciudad": "Puerto López",
+  "departamento": "Meta"
+ },
+ "puerto nare": {
+  "ciudad": "Puerto Nare",
+  "departamento": "Antioquia"
+ },
+ "puerto narino": {
+  "ciudad": "Puerto Nariño",
+  "departamento": "Amazonas"
+ },
+ "puerto parra": {
+  "ciudad": "Puerto Parra",
+  "departamento": "Santander"
+ },
+ "puerto rondon": {
+  "ciudad": "Puerto Rondón",
+  "departamento": "Arauca"
+ },
+ "puerto salgar": {
+  "ciudad": "Puerto Salgar",
+  "departamento": "Cundinamarca"
+ },
+ "puerto santander": {
+  "ciudad": "Puerto Santander",
+  "departamento": "Norte de Santander"
+ },
+ "puerto tejada": {
+  "ciudad": "Puerto Tejada",
+  "departamento": "Cauca"
+ },
+ "puerto triunfo": {
+  "ciudad": "Puerto Triunfo",
+  "departamento": "Antioquia"
+ },
+ "puerto wilches": {
+  "ciudad": "Puerto Wilches",
+  "departamento": "Santander"
+ },
+ "puli": {
+  "ciudad": "Pulí",
+  "departamento": "Cundinamarca"
+ },
+ "pupiales": {
+  "ciudad": "Pupiales",
+  "departamento": "Nariño"
+ },
+ "purace": {
+  "ciudad": "Puracé",
+  "departamento": "Cauca"
+ },
+ "purificacion": {
+  "ciudad": "Purificación",
+  "departamento": "Tolima"
+ },
+ "purisima": {
+  "ciudad": "Purísima",
+  "departamento": "Córdoba"
+ },
+ "quebradanegra": {
+  "ciudad": "Quebradanegra",
+  "departamento": "Cundinamarca"
+ },
+ "quetame": {
+  "ciudad": "Quetame",
+  "departamento": "Cundinamarca"
+ },
+ "quibdo": {
+  "ciudad": "Quibdó",
+  "departamento": "Chocó"
+ },
+ "quimbaya": {
+  "ciudad": "Quimbaya",
+  "departamento": "Quindío"
+ },
+ "quinchia": {
+  "ciudad": "Quinchía",
+  "departamento": "Risaralda"
+ },
+ "quipama": {
+  "ciudad": "Quípama",
+  "departamento": "Boyacá"
+ },
+ "quipile": {
+  "ciudad": "Quipile",
+  "departamento": "Cundinamarca"
+ },
+ "ragonvalia": {
+  "ciudad": "Ragonvalia",
+  "departamento": "Norte de Santander"
+ },
+ "ramiriqui": {
+  "ciudad": "Ramiriquí",
+  "departamento": "Boyacá"
+ },
+ "raquira": {
+  "ciudad": "Ráquira",
+  "departamento": "Boyacá"
+ },
+ "recetor": {
+  "ciudad": "Recetor",
+  "departamento": "Casanare"
+ },
+ "regidor": {
+  "ciudad": "Regidor",
+  "departamento": "Bolívar"
+ },
+ "remedios": {
+  "ciudad": "Remedios",
+  "departamento": "Antioquia"
+ },
+ "remolino": {
+  "ciudad": "Remolino",
+  "departamento": "Magdalena"
+ },
+ "repelon": {
+  "ciudad": "Repelón",
+  "departamento": "Atlántico"
+ },
+ "restrepo": {
+  "ciudad": "Restrepo",
+  "departamento": "Meta"
+ },
+ "ricaurte": {
+  "ciudad": "Ricaurte",
+  "departamento": "Cundinamarca"
+ },
+ "rio de oro": {
+  "ciudad": "Río de Oro",
+  "departamento": "Cesar"
+ },
+ "rio iro": {
+  "ciudad": "Río Iró",
+  "departamento": "Chocó"
+ },
+ "rio quito": {
+  "ciudad": "Río Quito",
+  "departamento": "Chocó"
+ },
+ "rio viejo": {
+  "ciudad": "Río Viejo",
+  "departamento": "Bolívar"
+ },
+ "rioblanco": {
+  "ciudad": "Rioblanco",
+  "departamento": "Tolima"
+ },
+ "riofrio": {
+  "ciudad": "Riofrío",
+  "departamento": "Valle del Cauca"
+ },
+ "riohacha": {
+  "ciudad": "Riohacha",
+  "departamento": "La Guajira"
+ },
+ "rionegro": {
+  "ciudad": "Rionegro",
+  "departamento": "Antioquia"
+ },
+ "riosucio": {
+  "ciudad": "Riosucio",
+  "departamento": "Caldas"
+ },
+ "rivera": {
+  "ciudad": "Rivera",
+  "departamento": "Huila"
+ },
+ "roberto payan": {
+  "ciudad": "Roberto Payán",
+  "departamento": "Nariño"
+ },
+ "roldanillo": {
+  "ciudad": "Roldanillo",
+  "departamento": "Valle del Cauca"
+ },
+ "roncesvalles": {
+  "ciudad": "Roncesvalles",
+  "departamento": "Tolima"
+ },
+ "rondon": {
+  "ciudad": "Rondón",
+  "departamento": "Boyacá"
+ },
+ "rosas": {
+  "ciudad": "Rosas",
+  "departamento": "Cauca"
+ },
+ "rovira": {
+  "ciudad": "Rovira",
+  "departamento": "Tolima"
+ },
+ "sabana de torres": {
+  "ciudad": "Sabana de Torres",
+  "departamento": "Santander"
+ },
+ "sabanagrande": {
+  "ciudad": "Sabanagrande",
+  "departamento": "Atlántico"
+ },
+ "sabanalarga": {
+  "ciudad": "Sabanalarga",
+  "departamento": "Antioquia"
+ },
+ "sabanas de san angel": {
+  "ciudad": "Sabanas de San Ángel",
+  "departamento": "Magdalena"
+ },
+ "sabaneta": {
+  "ciudad": "Sabaneta",
+  "departamento": "Antioquia"
+ },
+ "saboya": {
+  "ciudad": "Saboyá",
+  "departamento": "Boyacá"
+ },
+ "sacama": {
+  "ciudad": "Sácama",
+  "departamento": "Casanare"
+ },
+ "sachica": {
+  "ciudad": "Sáchica",
+  "departamento": "Boyacá"
+ },
+ "sahagun": {
+  "ciudad": "Sahagún",
+  "departamento": "Córdoba"
+ },
+ "saladoblanco": {
+  "ciudad": "Saladoblanco",
+  "departamento": "Huila"
+ },
+ "salamina": {
+  "ciudad": "Salamina",
+  "departamento": "Caldas"
+ },
+ "salazar de las palmas": {
+  "ciudad": "Salazar de Las Palmas",
+  "departamento": "Norte de Santander"
+ },
+ "saldana": {
+  "ciudad": "Saldaña",
+  "departamento": "Tolima"
+ },
+ "salento": {
+  "ciudad": "Salento",
+  "departamento": "Quindío"
+ },
+ "salgar": {
+  "ciudad": "Salgar",
+  "departamento": "Antioquia"
+ },
+ "samaca": {
+  "ciudad": "Samacá",
+  "departamento": "Boyacá"
+ },
+ "samana": {
+  "ciudad": "Samaná",
+  "departamento": "Caldas"
+ },
+ "samaniego": {
+  "ciudad": "Samaniego",
+  "departamento": "Nariño"
+ },
+ "sampues": {
+  "ciudad": "Sampués",
+  "departamento": "Sucre"
+ },
+ "san agustin": {
+  "ciudad": "San Agustín",
+  "departamento": "Huila"
+ },
+ "san alberto": {
+  "ciudad": "San Alberto",
+  "departamento": "Cesar"
+ },
+ "san andres": {
+  "ciudad": "San Andrés",
+  "departamento": "San Andrés y Providencia"
+ },
+ "san andres de cuerquia": {
+  "ciudad": "San Andrés de Cuerquia",
+  "departamento": "Antioquia"
+ },
+ "san andres de sotavento": {
+  "ciudad": "San Andrés de Sotavento",
+  "departamento": "Córdoba"
+ },
+ "san antero": {
+  "ciudad": "San Antero",
+  "departamento": "Córdoba"
+ },
+ "san antonio de palmito": {
+  "ciudad": "San Antonio de Palmito",
+  "departamento": "Sucre"
+ },
+ "san antonio de tequendama": {
+  "ciudad": "San Antonio del Tequendama",
+  "departamento": "Cundinamarca"
+ },
+ "san antonio del tequendama": {
+  "ciudad": "San Antonio del Tequendama",
+  "departamento": "Cundinamarca"
+ },
+ "san benito": {
+  "ciudad": "San Benito",
+  "departamento": "Santander"
+ },
+ "san benito abad": {
+  "ciudad": "San Benito Abad",
+  "departamento": "Sucre"
+ },
+ "san bernardo": {
+  "ciudad": "San Bernardo",
+  "departamento": "Cundinamarca"
+ },
+ "san bernardo del viento": {
+  "ciudad": "San Bernardo del Viento",
+  "departamento": "Córdoba"
+ },
+ "san calixto": {
+  "ciudad": "San Calixto",
+  "departamento": "Norte de Santander"
+ },
+ "san carlos de guaroa": {
+  "ciudad": "San Carlos de Guaroa",
+  "departamento": "Meta"
+ },
+ "san cayetano": {
+  "ciudad": "San Cayetano",
+  "departamento": "Cundinamarca"
+ },
+ "san cristobal": {
+  "ciudad": "San Cristóbal",
+  "departamento": "Bolívar"
+ },
+ "san diego": {
+  "ciudad": "San Diego",
+  "departamento": "Cesar"
+ },
+ "san eduardo": {
+  "ciudad": "San Eduardo",
+  "departamento": "Boyacá"
+ },
+ "san estanislao": {
+  "ciudad": "San Estanislao",
+  "departamento": "Bolívar"
+ },
+ "san fernando": {
+  "ciudad": "San Fernando",
+  "departamento": "Bolívar"
+ },
+ "san francisco": {
+  "ciudad": "San Francisco",
+  "departamento": "Antioquia"
+ },
+ "san gil": {
+  "ciudad": "San Gil",
+  "departamento": "Santander"
+ },
+ "san jacinto": {
+  "ciudad": "San Jacinto",
+  "departamento": "Bolívar"
+ },
+ "san jacinto del cauca": {
+  "ciudad": "San Jacinto del Cauca",
+  "departamento": "Bolívar"
+ },
+ "san jeronimo": {
+  "ciudad": "San Jerónimo",
+  "departamento": "Antioquia"
+ },
+ "san joaquin": {
+  "ciudad": "San Joaquín",
+  "departamento": "Santander"
+ },
+ "san jose": {
+  "ciudad": "San José",
+  "departamento": "Caldas"
+ },
+ "san jose de alban": {
+  "ciudad": "San José de Albán",
+  "departamento": "Nariño"
+ },
+ "san jose de la montana": {
+  "ciudad": "San José de la Montaña",
+  "departamento": "Antioquia"
+ },
+ "san jose de miranda": {
+  "ciudad": "San José de Miranda",
+  "departamento": "Santander"
+ },
+ "san jose de pare": {
+  "ciudad": "San José de Pare",
+  "departamento": "Boyacá"
+ },
+ "san jose de ure": {
+  "ciudad": "San José de Uré",
+  "departamento": "Córdoba"
+ },
+ "san jose del fragua": {
+  "ciudad": "San José del Fragua",
+  "departamento": "Caquetá"
+ },
+ "san jose del guaviare": {
+  "ciudad": "San José del Guaviare",
+  "departamento": "Guaviare"
+ },
+ "san jose del palmar": {
+  "ciudad": "San José del Palmar",
+  "departamento": "Chocó"
+ },
+ "san juan de arama": {
+  "ciudad": "San Juan de Arama",
+  "departamento": "Meta"
+ },
+ "san juan de betulia": {
+  "ciudad": "San Juan de Betulia",
+  "departamento": "Sucre"
+ },
+ "san juan de rioseco": {
+  "ciudad": "San Juan de Rioseco",
+  "departamento": "Cundinamarca"
+ },
+ "san juan de uraba": {
+  "ciudad": "San Juan de Urabá",
+  "departamento": "Antioquia"
+ },
+ "san juan del cesar": {
+  "ciudad": "San Juan del Cesar",
+  "departamento": "La Guajira"
+ },
+ "san juan nepomuceno": {
+  "ciudad": "San Juan Nepomuceno",
+  "departamento": "Bolívar"
+ },
+ "san juanito": {
+  "ciudad": "San Juanito",
+  "departamento": "Meta"
+ },
+ "san lorenzo": {
+  "ciudad": "San Lorenzo",
+  "departamento": "Nariño"
+ },
+ "san luis de gaceno": {
+  "ciudad": "San Luis de Gaceno",
+  "departamento": "Boyacá"
+ },
+ "san luis de palenque": {
+  "ciudad": "San Luis de Palenque",
+  "departamento": "Casanare"
+ },
+ "san marcos": {
+  "ciudad": "San Marcos",
+  "departamento": "Sucre"
+ },
+ "san martin de loba": {
+  "ciudad": "San Martín de Loba",
+  "departamento": "Bolívar"
+ },
+ "san mateo": {
+  "ciudad": "San Mateo",
+  "departamento": "Boyacá"
+ },
+ "san miguel": {
+  "ciudad": "San Miguel",
+  "departamento": "Putumayo"
+ },
+ "san miguel de sema": {
+  "ciudad": "San Miguel de Sema",
+  "departamento": "Boyacá"
+ },
+ "san onofre": {
+  "ciudad": "San Onofre",
+  "departamento": "Sucre"
+ },
+ "san pablo de borbur": {
+  "ciudad": "San Pablo de Borbur",
+  "departamento": "Boyacá"
+ },
+ "san pedro de cartago": {
+  "ciudad": "San Pedro de Cartago",
+  "departamento": "Nariño"
+ },
+ "san pedro de los milagros": {
+  "ciudad": "San Pedro de los Milagros",
+  "departamento": "Antioquia"
+ },
+ "san pedro de uraba": {
+  "ciudad": "San Pedro de Urabá",
+  "departamento": "Antioquia"
+ },
+ "san pelayo": {
+  "ciudad": "San Pelayo",
+  "departamento": "Córdoba"
+ },
+ "san roque": {
+  "ciudad": "San Roque",
+  "departamento": "Antioquia"
+ },
+ "san sebastian": {
+  "ciudad": "San Sebastián",
+  "departamento": "Cauca"
+ },
+ "san sebastian de buenavista": {
+  "ciudad": "San Sebastián de Buenavista",
+  "departamento": "Magdalena"
+ },
+ "san vicente de chucuri": {
+  "ciudad": "San Vicente de Chucurí",
+  "departamento": "Santander"
+ },
+ "san vicente del caguan": {
+  "ciudad": "San Vicente del Caguán",
+  "departamento": "Caquetá"
+ },
+ "san zenon": {
+  "ciudad": "San Zenón",
+  "departamento": "Magdalena"
+ },
+ "sandona": {
+  "ciudad": "Sandoná",
+  "departamento": "Nariño"
+ },
+ "santa ana": {
+  "ciudad": "Santa Ana",
+  "departamento": "Magdalena"
+ },
+ "santa barbara de pinto": {
+  "ciudad": "Santa Bárbara de Pinto",
+  "departamento": "Magdalena"
+ },
+ "santa catalina": {
+  "ciudad": "Santa Catalina",
+  "departamento": "Bolívar"
+ },
+ "santa fe de antioquia": {
+  "ciudad": "Santa Fe de Antioquia",
+  "departamento": "Antioquia"
+ },
+ "santa fe de bogota": {
+  "ciudad": "Bogotá",
+  "departamento": "Bogotá D.C."
+ },
+ "santa helena del opon": {
+  "ciudad": "Santa Helena del Opón",
+  "departamento": "Santander"
+ },
+ "santa isabel": {
+  "ciudad": "Santa Isabel",
+  "departamento": "Tolima"
+ },
+ "santa lucia": {
+  "ciudad": "Santa Lucía",
+  "departamento": "Atlántico"
+ },
+ "santa marta": {
+  "ciudad": "Santa Marta",
+  "departamento": "Magdalena"
+ },
+ "santa rosa de cabal": {
+  "ciudad": "Santa Rosa de Cabal",
+  "departamento": "Risaralda"
+ },
+ "santa rosa de osos": {
+  "ciudad": "Santa Rosa de Osos",
+  "departamento": "Antioquia"
+ },
+ "santa rosa de viterbo": {
+  "ciudad": "Santa Rosa de Viterbo",
+  "departamento": "Boyacá"
+ },
+ "santa rosa del sur": {
+  "ciudad": "Santa Rosa del Sur",
+  "departamento": "Bolívar"
+ },
+ "santa rosalia": {
+  "ciudad": "Santa Rosalía",
+  "departamento": "Vichada"
+ },
+ "santa sofia": {
+  "ciudad": "Santa Sofía",
+  "departamento": "Boyacá"
+ },
+ "santacruz": {
+  "ciudad": "Santacruz",
+  "departamento": "Nariño"
+ },
+ "santana": {
+  "ciudad": "Santana",
+  "departamento": "Boyacá"
+ },
+ "santander de quilichao": {
+  "ciudad": "Santander de Quilichao",
+  "departamento": "Cauca"
+ },
+ "santiago": {
+  "ciudad": "Santiago",
+  "departamento": "Norte de Santander"
+ },
+ "santo domingo": {
+  "ciudad": "Santo Domingo",
+  "departamento": "Antioquia"
+ },
+ "santo domingo de silos": {
+  "ciudad": "Santo Domingo de Silos",
+  "departamento": "Norte de Santander"
+ },
+ "santo tomas": {
+  "ciudad": "Santo Tomás",
+  "departamento": "Atlántico"
+ },
+ "santuario": {
+  "ciudad": "Santuario",
+  "departamento": "Risaralda"
+ },
+ "sapuyes": {
+  "ciudad": "Sapuyes",
+  "departamento": "Nariño"
+ },
+ "saravena": {
+  "ciudad": "Saravena",
+  "departamento": "Arauca"
+ },
+ "sardinata": {
+  "ciudad": "Sardinata",
+  "departamento": "Norte de Santander"
+ },
+ "sasaima": {
+  "ciudad": "Sasaima",
+  "departamento": "Cundinamarca"
+ },
+ "sativanorte": {
+  "ciudad": "Sativanorte",
+  "departamento": "Boyacá"
+ },
+ "sativasur": {
+  "ciudad": "Sativasur",
+  "departamento": "Boyacá"
+ },
+ "segovia": {
+  "ciudad": "Segovia",
+  "departamento": "Antioquia"
+ },
+ "sesquile": {
+  "ciudad": "Sesquilé",
+  "departamento": "Cundinamarca"
+ },
+ "sevilla": {
+  "ciudad": "Sevilla",
+  "departamento": "Valle del Cauca"
+ },
+ "siachoque": {
+  "ciudad": "Siachoque",
+  "departamento": "Boyacá"
+ },
+ "sibate": {
+  "ciudad": "Sibaté",
+  "departamento": "Cundinamarca"
+ },
+ "sibundoy": {
+  "ciudad": "Sibundoy",
+  "departamento": "Putumayo"
+ },
+ "silvania": {
+  "ciudad": "Silvania",
+  "departamento": "Cundinamarca"
+ },
+ "silvia": {
+  "ciudad": "Silvia",
+  "departamento": "Cauca"
+ },
+ "simacota": {
+  "ciudad": "Simacota",
+  "departamento": "Santander"
+ },
+ "simijaca": {
+  "ciudad": "Simijaca",
+  "departamento": "Cundinamarca"
+ },
+ "simiti": {
+  "ciudad": "Simití",
+  "departamento": "Bolívar"
+ },
+ "since": {
+  "ciudad": "Sincé",
+  "departamento": "Sucre"
+ },
+ "sincelejo": {
+  "ciudad": "Sincelejo",
+  "departamento": "Sucre"
+ },
+ "sipi": {
+  "ciudad": "Sipí",
+  "departamento": "Chocó"
+ },
+ "sitionuevo": {
+  "ciudad": "Sitionuevo",
+  "departamento": "Magdalena"
+ },
+ "soacha": {
+  "ciudad": "Soacha",
+  "departamento": "Cundinamarca"
+ },
+ "soata": {
+  "ciudad": "Soatá",
+  "departamento": "Boyacá"
+ },
+ "socha": {
+  "ciudad": "Socha",
+  "departamento": "Boyacá"
+ },
+ "socota": {
+  "ciudad": "Socotá",
+  "departamento": "Boyacá"
+ },
+ "sogamoso": {
+  "ciudad": "Sogamoso",
+  "departamento": "Boyacá"
+ },
+ "solano": {
+  "ciudad": "Solano",
+  "departamento": "Caquetá"
+ },
+ "soledad": {
+  "ciudad": "Soledad",
+  "departamento": "Atlántico"
+ },
+ "solita": {
+  "ciudad": "Solita",
+  "departamento": "Caquetá"
+ },
+ "somondoco": {
+  "ciudad": "Somondoco",
+  "departamento": "Boyacá"
+ },
+ "sonson": {
+  "ciudad": "Sonsón",
+  "departamento": "Antioquia"
+ },
+ "sopetran": {
+  "ciudad": "Sopetrán",
+  "departamento": "Antioquia"
+ },
+ "soplaviento": {
+  "ciudad": "Soplaviento",
+  "departamento": "Bolívar"
+ },
+ "sopo": {
+  "ciudad": "Sopó",
+  "departamento": "Cundinamarca"
+ },
+ "sora": {
+  "ciudad": "Sora",
+  "departamento": "Boyacá"
+ },
+ "soraca": {
+  "ciudad": "Soracá",
+  "departamento": "Boyacá"
+ },
+ "sotaquira": {
+  "ciudad": "Sotaquirá",
+  "departamento": "Boyacá"
+ },
+ "sotara": {
+  "ciudad": "Sotará",
+  "departamento": "Cauca"
+ },
+ "suaita": {
+  "ciudad": "Suaita",
+  "departamento": "Santander"
+ },
+ "suan": {
+  "ciudad": "Suán",
+  "departamento": "Atlántico"
+ },
+ "suarez": {
+  "ciudad": "Suárez",
+  "departamento": "Cauca"
+ },
+ "suaza": {
+  "ciudad": "Suaza",
+  "departamento": "Huila"
+ },
+ "subachoque": {
+  "ciudad": "Subachoque",
+  "departamento": "Cundinamarca"
+ },
+ "suesca": {
+  "ciudad": "Suesca",
+  "departamento": "Cundinamarca"
+ },
+ "supata": {
+  "ciudad": "Supatá",
+  "departamento": "Cundinamarca"
+ },
+ "supia": {
+  "ciudad": "Supía",
+  "departamento": "Caldas"
+ },
+ "surata": {
+  "ciudad": "Suratá",
+  "departamento": "Santander"
+ },
+ "susa": {
+  "ciudad": "Susa",
+  "departamento": "Cundinamarca"
+ },
+ "susacon": {
+  "ciudad": "Susacón",
+  "departamento": "Boyacá"
+ },
+ "sutamarchan": {
+  "ciudad": "Sutamarchán",
+  "departamento": "Boyacá"
+ },
+ "sutatausa": {
+  "ciudad": "Sutatausa",
+  "departamento": "Cundinamarca"
+ },
+ "sutatenza": {
+  "ciudad": "Sutatenza",
+  "departamento": "Boyacá"
+ },
+ "tabio": {
+  "ciudad": "Tabio",
+  "departamento": "Cundinamarca"
+ },
+ "tado": {
+  "ciudad": "Tadó",
+  "departamento": "Chocó"
+ },
+ "talaigua nuevo": {
+  "ciudad": "Talaigua Nuevo",
+  "departamento": "Bolívar"
+ },
+ "tamalameque": {
+  "ciudad": "Tamalameque",
+  "departamento": "Cesar"
+ },
+ "tamara": {
+  "ciudad": "Támara",
+  "departamento": "Casanare"
+ },
+ "tame": {
+  "ciudad": "Tame",
+  "departamento": "Arauca"
+ },
+ "tamesis": {
+  "ciudad": "Támesis",
+  "departamento": "Antioquia"
+ },
+ "taminango": {
+  "ciudad": "Taminango",
+  "departamento": "Nariño"
+ },
+ "tangua": {
+  "ciudad": "Tangua",
+  "departamento": "Nariño"
+ },
+ "taraira": {
+  "ciudad": "Taraira",
+  "departamento": "Vaupés"
+ },
+ "taraza": {
+  "ciudad": "Tarazá",
+  "departamento": "Antioquia"
+ },
+ "tarqui": {
+  "ciudad": "Tarqui",
+  "departamento": "Huila"
+ },
+ "tarso": {
+  "ciudad": "Tarso",
+  "departamento": "Antioquia"
+ },
+ "tasco": {
+  "ciudad": "Tasco",
+  "departamento": "Boyacá"
+ },
+ "tauramena": {
+  "ciudad": "Tauramena",
+  "departamento": "Casanare"
+ },
+ "tausa": {
+  "ciudad": "Tausa",
+  "departamento": "Cundinamarca"
+ },
+ "tello": {
+  "ciudad": "Tello",
+  "departamento": "Huila"
+ },
+ "tena": {
+  "ciudad": "Tena",
+  "departamento": "Cundinamarca"
+ },
+ "tenerife": {
+  "ciudad": "Tenerife",
+  "departamento": "Magdalena"
+ },
+ "tenjo": {
+  "ciudad": "Tenjo",
+  "departamento": "Cundinamarca"
+ },
+ "tenza": {
+  "ciudad": "Tenza",
+  "departamento": "Boyacá"
+ },
+ "teorama": {
+  "ciudad": "Teorama",
+  "departamento": "Norte de Santander"
+ },
+ "teruel": {
+  "ciudad": "Teruel",
+  "departamento": "Huila"
+ },
+ "tesalia": {
+  "ciudad": "Tesalia",
+  "departamento": "Huila"
+ },
+ "tibacuy": {
+  "ciudad": "Tibacuy",
+  "departamento": "Cundinamarca"
+ },
+ "tibana": {
+  "ciudad": "Tibaná",
+  "departamento": "Boyacá"
+ },
+ "tibasosa": {
+  "ciudad": "Tibasosa",
+  "departamento": "Boyacá"
+ },
+ "tibirita": {
+  "ciudad": "Tibirita",
+  "departamento": "Cundinamarca"
+ },
+ "tibu": {
+  "ciudad": "Tibú",
+  "departamento": "Norte de Santander"
+ },
+ "tierralta": {
+  "ciudad": "Tierralta",
+  "departamento": "Córdoba"
+ },
+ "timana": {
+  "ciudad": "Timaná",
+  "departamento": "Huila"
+ },
+ "timbio": {
+  "ciudad": "Timbío",
+  "departamento": "Cauca"
+ },
+ "timbiqui": {
+  "ciudad": "Timbiquí",
+  "departamento": "Cauca"
+ },
+ "tinjaca": {
+  "ciudad": "Tinjacá",
+  "departamento": "Boyacá"
+ },
+ "tipacoque": {
+  "ciudad": "Tipacoque",
+  "departamento": "Boyacá"
+ },
+ "tiquisio": {
+  "ciudad": "Tiquisio",
+  "departamento": "Bolívar"
+ },
+ "titiribi": {
+  "ciudad": "Titiribí",
+  "departamento": "Antioquia"
+ },
+ "toca": {
+  "ciudad": "Toca",
+  "departamento": "Boyacá"
+ },
+ "tocaima": {
+  "ciudad": "Tocaima",
+  "departamento": "Cundinamarca"
+ },
+ "tocancipa": {
+  "ciudad": "Tocancipá",
+  "departamento": "Cundinamarca"
+ },
+ "togui": {
+  "ciudad": "Togüí",
+  "departamento": "Boyacá"
+ },
+ "toledo": {
+  "ciudad": "Toledo",
+  "departamento": "Antioquia"
+ },
+ "tolu": {
+  "ciudad": "Tolú",
+  "departamento": "Sucre"
+ },
+ "tolu viejo": {
+  "ciudad": "Tolú Viejo",
+  "departamento": "Sucre"
+ },
+ "tona": {
+  "ciudad": "Tona",
+  "departamento": "Santander"
+ },
+ "topaga": {
+  "ciudad": "Tópaga",
+  "departamento": "Boyacá"
+ },
+ "topaipi": {
+  "ciudad": "Topaipí",
+  "departamento": "Cundinamarca"
+ },
+ "toribio": {
+  "ciudad": "Toribío",
+  "departamento": "Cauca"
+ },
+ "toro": {
+  "ciudad": "Toro",
+  "departamento": "Valle del Cauca"
+ },
+ "tota": {
+  "ciudad": "Tota",
+  "departamento": "Boyacá"
+ },
+ "totoro": {
+  "ciudad": "Totoró",
+  "departamento": "Cauca"
+ },
+ "trinidad": {
+  "ciudad": "Trinidad",
+  "departamento": "Casanare"
+ },
+ "trujillo": {
+  "ciudad": "Trujillo",
+  "departamento": "Valle del Cauca"
+ },
+ "tubara": {
+  "ciudad": "Tubará",
+  "departamento": "Atlántico"
+ },
+ "tuchin": {
+  "ciudad": "Tuchín",
+  "departamento": "Córdoba"
+ },
+ "tulua": {
+  "ciudad": "Tuluá",
+  "departamento": "Valle del Cauca"
+ },
+ "tumaco": {
+  "ciudad": "Tumaco",
+  "departamento": "Nariño"
+ },
+ "tunja": {
+  "ciudad": "Tunja",
+  "departamento": "Boyacá"
+ },
+ "tunungua": {
+  "ciudad": "Tununguá",
+  "departamento": "Boyacá"
+ },
+ "tuquerres": {
+  "ciudad": "Túquerres",
+  "departamento": "Nariño"
+ },
+ "turbaco": {
+  "ciudad": "Turbaco",
+  "departamento": "Bolívar"
+ },
+ "turbana": {
+  "ciudad": "Turbaná",
+  "departamento": "Bolívar"
+ },
+ "turbo": {
+  "ciudad": "Turbo",
+  "departamento": "Antioquia"
+ },
+ "turmeque": {
+  "ciudad": "Turmequé",
+  "departamento": "Boyacá"
+ },
+ "tuta": {
+  "ciudad": "Tuta",
+  "departamento": "Boyacá"
+ },
+ "tutaza": {
+  "ciudad": "Tutazá",
+  "departamento": "Boyacá"
+ },
+ "ubala": {
+  "ciudad": "Ubalá",
+  "departamento": "Cundinamarca"
+ },
+ "ubaque": {
+  "ciudad": "Ubaque",
+  "departamento": "Cundinamarca"
+ },
+ "ubate": {
+  "ciudad": "Ubaté",
+  "departamento": "Cundinamarca"
+ },
+ "ulloa": {
+  "ciudad": "Ulloa",
+  "departamento": "Valle del Cauca"
+ },
+ "umbita": {
+  "ciudad": "Úmbita",
+  "departamento": "Boyacá"
+ },
+ "une": {
+  "ciudad": "Une",
+  "departamento": "Cundinamarca"
+ },
+ "unguia": {
+  "ciudad": "Unguía",
+  "departamento": "Chocó"
+ },
+ "union panamericana": {
+  "ciudad": "Unión Panamericana",
+  "departamento": "Chocó"
+ },
+ "uramita": {
+  "ciudad": "Uramita",
+  "departamento": "Antioquia"
+ },
+ "uribia": {
+  "ciudad": "Uribia",
+  "departamento": "La Guajira"
+ },
+ "urrao": {
+  "ciudad": "Urrao",
+  "departamento": "Antioquia"
+ },
+ "urumita": {
+  "ciudad": "Urumita",
+  "departamento": "La Guajira"
+ },
+ "usiacuri": {
+  "ciudad": "Usiacurí",
+  "departamento": "Atlántico"
+ },
+ "utica": {
+  "ciudad": "Útica",
+  "departamento": "Cundinamarca"
+ },
+ "valdivia": {
+  "ciudad": "Valdivia",
+  "departamento": "Antioquia"
+ },
+ "valencia": {
+  "ciudad": "Valencia",
+  "departamento": "Córdoba"
+ },
+ "valle de san jose": {
+  "ciudad": "Valle de San José",
+  "departamento": "Santander"
+ },
+ "valle de san juan": {
+  "ciudad": "Valle de San Juan",
+  "departamento": "Tolima"
+ },
+ "valle del guamuez": {
+  "ciudad": "Valle del Guamuez",
+  "departamento": "Putumayo"
+ },
+ "valledupar": {
+  "ciudad": "Valledupar",
+  "departamento": "Cesar"
+ },
+ "valparaiso": {
+  "ciudad": "Valparaíso",
+  "departamento": "Antioquia"
+ },
+ "vegachi": {
+  "ciudad": "Vegachí",
+  "departamento": "Antioquia"
+ },
+ "velez": {
+  "ciudad": "Vélez",
+  "departamento": "Santander"
+ },
+ "venadillo": {
+  "ciudad": "Venadillo",
+  "departamento": "Tolima"
+ },
+ "venecia": {
+  "ciudad": "Venecia",
+  "departamento": "Antioquia"
+ },
+ "ventaquemada": {
+  "ciudad": "Ventaquemada",
+  "departamento": "Boyacá"
+ },
+ "vergara": {
+  "ciudad": "Vergara",
+  "departamento": "Cundinamarca"
+ },
+ "versalles": {
+  "ciudad": "Versalles",
+  "departamento": "Valle del Cauca"
+ },
+ "vetas": {
+  "ciudad": "Vetas",
+  "departamento": "Santander"
+ },
+ "viani": {
+  "ciudad": "Vianí",
+  "departamento": "Cundinamarca"
+ },
+ "victoria": {
+  "ciudad": "Victoria",
+  "departamento": "Caldas"
+ },
+ "vigia del fuerte": {
+  "ciudad": "Vigía del Fuerte",
+  "departamento": "Antioquia"
+ },
+ "vijes": {
+  "ciudad": "Vijes",
+  "departamento": "Valle del Cauca"
+ },
+ "villa caro": {
+  "ciudad": "Villa Caro",
+  "departamento": "Norte de Santander"
+ },
+ "villa de leyva": {
+  "ciudad": "Villa de Leyva",
+  "departamento": "Boyacá"
+ },
+ "villa del rosario": {
+  "ciudad": "Villa del Rosario",
+  "departamento": "Norte de Santander"
+ },
+ "villa rica": {
+  "ciudad": "Villa Rica",
+  "departamento": "Cauca"
+ },
+ "villagarzon": {
+  "ciudad": "Villagarzón",
+  "departamento": "Putumayo"
+ },
+ "villagomez": {
+  "ciudad": "Villagómez",
+  "departamento": "Cundinamarca"
+ },
+ "villahermosa": {
+  "ciudad": "Villahermosa",
+  "departamento": "Tolima"
+ },
+ "villamaria": {
+  "ciudad": "Villamaría",
+  "departamento": "Caldas"
+ },
+ "villapinzon": {
+  "ciudad": "Villapinzón",
+  "departamento": "Cundinamarca"
+ },
+ "villarrica": {
+  "ciudad": "Villarrica",
+  "departamento": "Tolima"
+ },
+ "villavicencio": {
+  "ciudad": "Villavicencio",
+  "departamento": "Meta"
+ },
+ "villavieja": {
+  "ciudad": "Villavieja",
+  "departamento": "Huila"
+ },
+ "villeta": {
+  "ciudad": "Villeta",
+  "departamento": "Cundinamarca"
+ },
+ "viota": {
+  "ciudad": "Viotá",
+  "departamento": "Cundinamarca"
+ },
+ "viracacha": {
+  "ciudad": "Viracachá",
+  "departamento": "Boyacá"
+ },
+ "vista hermosa": {
+  "ciudad": "Vista Hermosa",
+  "departamento": "Meta"
+ },
+ "viterbo": {
+  "ciudad": "Viterbo",
+  "departamento": "Caldas"
+ },
+ "yacopi": {
+  "ciudad": "Yacopí",
+  "departamento": "Cundinamarca"
+ },
+ "yacuanquer": {
+  "ciudad": "Yacuanquer",
+  "departamento": "Nariño"
+ },
+ "yaguara": {
+  "ciudad": "Yaguará",
+  "departamento": "Huila"
+ },
+ "yali": {
+  "ciudad": "Yalí",
+  "departamento": "Antioquia"
+ },
+ "yarumal": {
+  "ciudad": "Yarumal",
+  "departamento": "Antioquia"
+ },
+ "yolombo": {
+  "ciudad": "Yolombó",
+  "departamento": "Antioquia"
+ },
+ "yondo": {
+  "ciudad": "Yondó",
+  "departamento": "Antioquia"
+ },
+ "yopal": {
+  "ciudad": "Yopal",
+  "departamento": "Casanare"
+ },
+ "yotoco": {
+  "ciudad": "Yotoco",
+  "departamento": "Valle del Cauca"
+ },
+ "yumbo": {
+  "ciudad": "Yumbo",
+  "departamento": "Valle del Cauca"
+ },
+ "zambrano": {
+  "ciudad": "Zambrano",
+  "departamento": "Bolívar"
+ },
+ "zapatoca": {
+  "ciudad": "Zapatoca",
+  "departamento": "Santander"
+ },
+ "zapayan": {
+  "ciudad": "Zapayán",
+  "departamento": "Magdalena"
+ },
+ "zaragoza": {
+  "ciudad": "Zaragoza",
+  "departamento": "Antioquia"
+ },
+ "zarzal": {
+  "ciudad": "Zarzal",
+  "departamento": "Valle del Cauca"
+ },
+ "zetaquira": {
+  "ciudad": "Zetaquira",
+  "departamento": "Boyacá"
+ },
+ "zipacon": {
+  "ciudad": "Zipacón",
+  "departamento": "Cundinamarca"
+ },
+ "zipaquira": {
+  "ciudad": "Zipaquirá",
+  "departamento": "Cundinamarca"
+ },
+ "zona bananera": {
+  "ciudad": "Zona Bananera",
+  "departamento": "Magdalena"
+ }
+}
